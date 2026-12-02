@@ -10,5 +10,8 @@ disable = [
     "MD082"
 ]
 
+[MD076]
+allow-loose-continuation = true
+
 [MD093]
 code = false
