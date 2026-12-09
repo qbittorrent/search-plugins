@@ -10,6 +10,9 @@ disable = [
     "MD082"
 ]
 
+[MD033]
+table-allowed-elements = ["br"]
+
 [MD076]
 allow-loose-continuation = true
 
