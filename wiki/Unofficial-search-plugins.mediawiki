@@ -459,14 +459,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://Scare.ca/dl/qBittorrent/thepiratebay.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
 | ✔ qbt 4.4.4 / Python 3.8.10
 |-
-| [[https://www.google.com/s2/favicons?domain=therarbg.com#.png]] [https://therarbg.com/ The RarBg]
+| [[https://camo.githubusercontent.com/21cd2db9f5a7f51900c122a7bbb3e7700ddef168afa4e338de9c7bb0f4100e19/68747470733a2f2f7777772e676f6f676c652e636f6d2f73322f66617669636f6e733f646f6d61696e3d74686572617262672e636f6d232e706e67]] [https://therarbg.com/ The RarBg]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.3
 | 20/Oct/2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/therarbg.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
 | ✔ qbt 4.6.x / Python 3.9.x
 |-
-| [[https://www.google.com/s2/favicons?domain=therarbg.com#.png]] [https://therarbg.com/ The RarBg via API]
+| [[https://camo.githubusercontent.com/21cd2db9f5a7f51900c122a7bbb3e7700ddef168afa4e338de9c7bb0f4100e19/68747470733a2f2f7777772e676f6f676c652e636f6d2f73322f66617669636f6e733f646f6d61696e3d74686572617262672e636f6d232e706e67]] [https://therarbg.com/ The RarBg via API]
 | [https://github.com/Sophist-UK/qbittorent_search_engines]
 | 1.0
 | 8/Dec/2026
