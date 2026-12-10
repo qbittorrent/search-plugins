@@ -20,7 +20,7 @@ Use clear, appropriate English suitable for non-native readers.
   task. Do not review or suggest changes for files/directories excluded in:
   * .gitignore
   * .pre-commit-config.yaml
-
+* For externally hosted resources, do not review them. Only check whether the links are still active.
 * Prioritize review metrics in this order:
   * Correctness
     * Logic errors and edge cases
@@ -32,7 +32,6 @@ Use clear, appropriate English suitable for non-native readers.
   * Coding style
     * Prefer idiomatic expressions
     * Check for English grammar issues
-
 * For each issue found, explain impact clearly and provide concrete, actionable fixes.
 
 ## Contribution Policy
