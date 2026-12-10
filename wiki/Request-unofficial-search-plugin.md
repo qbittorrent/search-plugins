@@ -60,7 +60,7 @@ Please keep the list sorted alphabetically by the `Site` column.
 | sound-park.world | NO | N/A | ~Torrent for music~ This is no longer working |
 | speed.cd | NO | N/A | a nice private tracker |
 | [tamilblasters.com](https://tamilblasters.com) | NO | N/A | latest movies fast uploads, indian movies/tv shows, login not required, [rss-feed](https://tamilblasters.com/index.php?/discover/all.xml/) |
-| [TheRarBg](https://therarbg.com) | DONE | [BurningMop](https://github.com/BurningMop/qBittorrent-Search-Plugins/blob/main/therarbg.py) | Great torrent indexer, RarBg successor |
+| [TheRarBg](https://therarbg.com) | DONE | [BurningMop](https://github.com/BurningMop/qBittorrent-Search-Plugins/blob/main/therarbg.py)<br/>[SophistUK](https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py) | Great torrent indexer, RarBg successor<br/>The SophistUK plugin uses the official API and should work if the BurningMop's webscrape version doesn't. |
 | [toloka.to](https://toloka.to) | DONE | [PlayDay](https://github.com/playday3008/qBittorrent-plugins/blob/main/plugins/search/toloka_to.py) | The most popular Ukrainian tracker. Have the biggest content library in the Ukrainian language. Requires Login. Behind Cloudflare protection |
 | torrent-paradise.ml | NO | N/A | This is no longer working |
 | torrentday.com | NO | N/A | have invite |
