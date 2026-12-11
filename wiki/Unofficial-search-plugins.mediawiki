@@ -28,576 +28,576 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.2
 | 19/Mar<br>2023
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/academictorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5 <br>**READ REPOSITORY NOTES**
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/academictorrents.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5 <br>**READ REPOSITORY NOTES**
 |-
 | [[https://raw.githubusercontent.com/nishizhen/qBit-search-plugins/main/favicon.png]] [https://acg.rip/ acgrip]
 | [https://github.com/nishizhen/qBit-search-plugins nishizhen]
 | 2.1
 | 4/Aug<br>2026
-| [https://raw.githubusercontent.com/nishizhen/qBit-search-plugins/main/acgrip.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.10+
+| [https://raw.githubusercontent.com/nishizhen/qBit-search-plugins/main/acgrip.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.10+
 |-
 | [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.png]] [http://down.ali213.net/ ali213.net]
 | [https://github.com/hannsen/qbittorrent_search_plugins/ hannsen]
 | 1.00
 | 25/Dec<br>2017
-| [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-ali213net--ali213py [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.1.x / Python 3.5.0 <br>❗ qbt 4.3.0.1 / Python 3.9
+| [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.py [[📥 Download]]]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-ali213net--ali213py [[📖 Readme]]]
+| ✔️ qbt 4.1.x / Python 3.5.0 <br>❗ qbt 4.3.0.1 / Python 3.9
 |-
 | [[https://www.google.com/s2/favicons?domain=anidex.info#.png]] [http://anidex.info/ anidex.info]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.02
 | 06/Jul<br>2019
-| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/anidex.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.1.x / Python 3.5.0
+| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/anidex.py [[📥 Download]]]
+| ✔️ qbt 4.1.x / Python 3.5.0
 |-
 | [[https://github.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/blob/main/screenshots/animetosho.png]] [http://animetosho.org/ animetosho.org]
 | [https://github.com/AlaaBrahim AlaaBrahim]
 | 1.1.0
 | 14/Nov<br>2024
-| [https://raw.githubusercontent.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/main/animetosho.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x / Python 3.x.x
+| [https://raw.githubusercontent.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/main/animetosho.py [[📥 Download]]]
+| ✔️ qbt 4.5.x / Python 3.x.x
 |-
 | [[https://raw.githubusercontent.com/Phlexis96/qBitTorrent-animetosho-search-plugin/main/screenshots/animetosho.png]][https://animetosho.xyz/ Anime Tosho]
 | [https://github.com/Phlexis96/qBitTorrent-animetosho-search-plugin Phlexis96]
 | 1.2.1
 | 26/Sep<br>2026
-| [https://raw.githubusercontent.com/Phlexis96/qBitTorrent-animetosho-search-plugin/main/animetosho.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.x / 5.x / Python 3.x
+| [https://raw.githubusercontent.com/Phlexis96/qBitTorrent-animetosho-search-plugin/main/animetosho.py [[📥 Download]]]
+| ✔️ qbt 4.x / 5.x / Python 3.x
 |-
 | [[https://apachetorrent.com/icon.png]] [https://apachetorrent.com/ Apache Torrent]
 | [https://github.com/bebetoh bebetoh]
 | 1.0.0
 | 05/Apr<br>2026
-| [https://gist.githubusercontent.com/bebetoh/3bb49cdf2b3718937b5446db1e4a4915/raw/1819e3ed75faa0da1571173a677081dc107054aa/apachetorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.x / Python 3.11.x
+| [https://gist.githubusercontent.com/bebetoh/3bb49cdf2b3718937b5446db1e4a4915/raw/1819e3ed75faa0da1571173a677081dc107054aa/apachetorrent.py [[📥 Download]]]
+| ✔️ qbt 5.1.x / Python 3.11.x
 |-
 | [[https://raw.githubusercontent.com/nklido/qBittorrent_search_engines/master/engines/audiobookbay_icon_16x16.png]] [http://theaudiobookbay.se/ AudioBook Bay (ABB) ]
 | [https://github.com/nklido/qBittorrent_search_engines nKlido]
 | 0.4
 | 22/Feb<br>2025
-| [https://raw.githubusercontent.com/nklido/qBittorrent_search_engines/master/engines/audiobookbay.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.12.x
+| [https://raw.githubusercontent.com/nklido/qBittorrent_search_engines/master/engines/audiobookbay.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.12.x
 |-
 | [[https://www.google.com/s2/favicons?domain=bitsearch.to#.png]] [https://bitsearch.to/ Bit Search]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 13/Apr/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/bitsearch.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/bitsearch.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=bt4gprx.com#.png]] [https://bt4gprx.com/ bt4gprx]
 | [https://github.com/TuckerWarlock/qbittorrent-search-plugins TuckerWarlock]
 | 2.0
 | 27/Aug<br>2023
-| [https://raw.githubusercontent.com/TuckerWarlock/qbittorrent-search-plugins/main/bt4gprx.com/bt4gprx.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x / Python 3.10.x<br>❗ Working when DDOS Cloudflare<br>protection is disabled
+| [https://raw.githubusercontent.com/TuckerWarlock/qbittorrent-search-plugins/main/bt4gprx.com/bt4gprx.py [[📥 Download]]]
+| ✔️ qbt 4.5.x / Python 3.10.x<br>❗ Working when DDOS Cloudflare<br>protection is disabled
 |-
 | [[https://www.google.com/s2/favicons?domain=btdig.com#.png]] [https://btdig.com/ btdig]
 | [https://github.com/galaris/BTDigg-qBittorrent-plugin galaris]
 | 1.1
 | 24/Jul<br>2024
-| [https://raw.githubusercontent.com/galaris/BTDigg-qBittorrent-plugin/main/btdig.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.4 / Python 3.9.x
+| [https://raw.githubusercontent.com/galaris/BTDigg-qBittorrent-plugin/main/btdig.py [[📥 Download]]]
+| ✔️ qbt 4.6.4 / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=calidadtorrent.com#.png]] [https://calidadtorrent.com/ CalidadTorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 24/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/calidadtorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/calidadtorrent.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=cloudtorrents.com#.png]] [https://cloudtorrents.com/ CloudTorrents]
 | [https://github.com/elazar elazar]
 | 1.0
 | 31/Dec<br>2024
-| [https://raw.githubusercontent.com/elazar/qbittorrent-search-plugins/refs/heads/add-cloudtorrents-plugin/nova3/engines/cloudtorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.3 / Python 3.9.0
+| [https://raw.githubusercontent.com/elazar/qbittorrent-search-plugins/refs/heads/add-cloudtorrents-plugin/nova3/engines/cloudtorrents.py [[📥 Download]]]
+| ✔️ qbt 5.0.3 / Python 3.9.0
 |-
 | [[https://github.com/menegop/qbfrench/blob/master/cpasbien.png]] [http://www.cpasbien.moe Cpasbien]
 | [https://github.com/MarcBresson/cpasbien MarcBresson]
 | 2.2
 | 24/Dec<br>2023
-| [https://raw.githubusercontent.com/MarcBresson/cpasbien/master/src/cpasbien.py [[https://github.com/MarcBresson/cpasbien/blob/master/assets/Download.gif]]]
-| ✔ qbt 4.5.x / Python 3.11.x
+| [https://raw.githubusercontent.com/MarcBresson/cpasbien/master/src/cpasbien.py [[📥 Download]]]
+| ✔️ qbt 4.5.x / Python 3.11.x
 |-
 | [[https://github.com/bugsbringer/qbit-plugins/blob/master/darklibria.png]] [https://dark-libria.it/ dark-libria]
 | [https://github.com/bugsbringer/qbit-plugins Bugsbringer]
 | 0.10
 | 20/Jun<br>2020
-| [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/darklibria.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.5.0
+| [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/darklibria.py [[📥 Download]]]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.5.0
 |-
 | [[https://www.google.com/s2/favicons?domain=divxtotal.wtf#.png]] [https://divxtotal.wtf/ divxtotal]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/divxtotal.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/divxtotal.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 
 | [[https://i.imgur.com/2QEr3r0.png]] [https://share.dmhy.org/ DMHY]
 | [https://github.com/ZH1637/dmhy ZH]
 | 1.0
 | 25/Nov<br>2023
-| [https://raw.githubusercontent.com/ZH1637/dmhy/main/dmhy.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.10.0
+| [https://raw.githubusercontent.com/ZH1637/dmhy/main/dmhy.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.10.0
 |-
 | [[https://i.imgur.com/2QEr3r0.png]] [https://share.dmhy.org/ DMHY]
 | [https://github.com/diazchika/dmhy dchika]
 | 1.0
 | 8/Jul<br>2024
-| [https://raw.githubusercontent.com/diazchika/dmhy/main/dmhy.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python >= 3.7
+| [https://raw.githubusercontent.com/diazchika/dmhy/main/dmhy.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python >= 3.7
 |-
 | [[https://github.com/Bioux1/qbtSearchPlugins/blob/main/dodi_repacks.png]] [https://dodi-repacks.site/ DODI Repacks]
 | [https://github.com/Bioux1/qbtSearchPlugins Bioux1]
 | 1.1
 | 01/May<br>2025
-| [https://raw.githubusercontent.com/Bioux1/qbtSearchPlugins/main/dodi_repacks.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.0 / Python 3.13.3
+| [https://raw.githubusercontent.com/Bioux1/qbtSearchPlugins/main/dodi_repacks.py [[📥 Download]]]
+| ✔️ qbt 5.1.0 / Python 3.13.3
 |-
 | [[https://github.com/dangar16/dontorrent-plugin/blob/main/icono%20dontorrent.png]] [https://dontorrent.cologne/ Dontorrent]
 | [https://github.com/dangar16/dontorrent-plugin dangar16]
 | 1.0
 | 24/Sep<br>2024
-| [https://raw.githubusercontent.com/dangar16/dontorrent-plugin/main/dontorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.5 / Python 3.9.7
+| [https://raw.githubusercontent.com/dangar16/dontorrent-plugin/main/dontorrent.py [[📥 Download]]]
+| ✔️ qbt 4.6.5 / Python 3.9.7
 |-
 | [[https://www.google.com/s2/favicons?domain=dontorrent.equipment#.png]] [https://dontorrent.equipment/ dontorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/dontorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/dontorrent.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://github.com/iordic/qbittorrent-search-plugins/raw/master/images/icons/elitetorrent.png]] [https://www.elitetorrent.com/ Elitetorrent]
 | [https://github.com/iordic/qbittorrent-search-plugins iordic]
 | 1.5
 | 21/Sep<br>2024
-| [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/elitetorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.7 / Python 3.9.5
+| [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/elitetorrent.py [[📥 Download]]]
+| ✔️ qbt 4.6.7 / Python 3.9.5
 |-
 | [[https://www.google.com/s2/favicons?domain=esmeraldatorrent.com#.png]] [https://esmeraldatorrent.com/ esmeraldatorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/esmeraldatorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/esmeraldatorrent.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=eztvx.to#.png]] [https://eztvx.to/ EZTV]
 | [https://github.com/DrPurp/eztvx-qbittorrent-plugin DrPurp]
 | 2.00
 | 18/Apr<br>2026
-| [https://raw.githubusercontent.com/DrPurp/eztvx-qbittorrent-plugin/main/eztvx.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.x / Python 3.x — Uses official EZTV JSON API
+| [https://raw.githubusercontent.com/DrPurp/eztvx-qbittorrent-plugin/main/eztvx.py [[📥 Download]]]
+| ✔️ qbt 5.x / Python 3.x — Uses official EZTV JSON API
 |-
 | [[https://github.com/afalvarezsite/qbtFitGirl-search/blob/main/fitgirl_repacks.jpg]] [https://fitgirl-repacks.site/ FitGirl Repacks]
 | [https://github.com/afalvarezsite/qbtFitGirl-search afalvarezsite]
 | 3.5
 | 14/Oct<br>2026
-| [https://raw.githubusercontent.com/afalvarezsite/qbtFitGirl-search/main/fitgirl_repacks.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.1.0+ / Python 3.7+
+| [https://raw.githubusercontent.com/afalvarezsite/qbtFitGirl-search/main/fitgirl_repacks.py [[📥 Download]]]
+| ✔️ qbt 4.1.0+ / Python 3.7+
 |-
 | [[https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/glotorrents.png]] [https://glodls.to/ GloTorrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.5
 | 28/Jul<br>2022
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/glotorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.5 / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/glotorrents.py [[📥 Download]]]
+| ✔️ qbt 4.3.5 / Python 3.8.5
 |-
 | [[https://gog-games.to/favicon-16x16.png]] [https://gog-games.to/ Gog-games]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 10/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/goggames.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read this [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH) INFO]
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/goggames.py [[📥 Download]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read this [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH) INFO]
 |-
 | [[https://raw.githubusercontent.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin/main/internetarchive.png]] [https://archive.org/ Internet Archive]
 | [https://github.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin OyunErbabi]
 | 1.1
 | 26/Oct/2026
-| [https://raw.githubusercontent.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin/main/internetarchive.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.4 / Python 3.12<br>Only items with an archive.org torrent; seeds/leechers not available
+| [https://raw.githubusercontent.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin/main/internetarchive.py [[📥 Download]]]
+| ✔️ qbt 5.0.4 / Python 3.12<br>Only items with an archive.org torrent; seeds/leechers not available
 |-
 | [[https://raw.githubusercontent.com/arihan-1560795/jackettdedup/main/docs/images/icon.png]] [https://github.com/arihan-1560795/jackettdedup jackettdedup]
 | [https://github.com/arihan-1560795/jackettdedup arihan-1560795]
 | 2.12
 | 27/Oct<br>2026
-| [https://raw.githubusercontent.com/arihan-1560795/jackettdedup/main/jackettdedup.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/arihan-1560795/jackettdedup#readme [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.1.x / Python 3.9+ <br>Needs [https://github.com/Jackett/Jackett Jackett]. Replaces the official Jackett plugin. Merges torrent search results + trackers that share the same infohash into one row. Also dedupes torrents with matching names+sizes
+| [https://raw.githubusercontent.com/arihan-1560795/jackettdedup/main/jackettdedup.py [[📥 Download]]]<br>[https://github.com/arihan-1560795/jackettdedup#readme [[📖 Readme]]]
+| ✔️ qbt 5.1.x / Python 3.9+ <br>Needs [https://github.com/Jackett/Jackett Jackett]. Replaces the official Jackett plugin. Merges torrent search results + trackers that share the same infohash into one row. Also dedupes torrents with matching names+sizes
 |-
 | [[https://raw.githubusercontent.com/gusperroni/jackettless/main/icon.png]] [https://github.com/gusperroni/jackettless Jackettless]
 | [https://github.com/gusperroni/jackettless gusperroni]
 | 1.10
 | 21/Nov<br>2026
-| [https://raw.githubusercontent.com/gusperroni/jackettless/main/jackettless.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/gusperroni/jackettless#readme [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.3.x / Python 3.9+ <br>Runs [https://github.com/Jackett/Jackett Jackett]'s indexer definitions directly, without a Jackett server. Searches every public indexer by default. Settings, as private trackers and logins, are set in <code>jackettless.json</code>. Merge duplicate results by infohash, as done by [https://github.com/arihan-1560795/jackettdedup jackettdedup]
+| [https://raw.githubusercontent.com/gusperroni/jackettless/main/jackettless.py [[📥 Download]]]<br>[https://github.com/gusperroni/jackettless#readme [[📖 Readme]]]
+| ✔️ qbt 5.3.x / Python 3.9+ <br>Runs [https://github.com/Jackett/Jackett Jackett]'s indexer definitions directly, without a Jackett server. Searches every public indexer by default. Settings, as private trackers and logins, are set in <code>jackettless.json</code>. Merge duplicate results by infohash, as done by [https://github.com/arihan-1560795/jackettdedup jackettdedup]
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/kickasstorrents.png]] [https://katcr.to/ Kickass Torrent]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 28/Jul<br>2022
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://www.google.com/s2/favicons?domain=linuxtracker.org#.png]] [http://linuxtracker.org/ Linux Tracker]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.00
 | 12/Apr<br>2017
-| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/6074a7cccb90dfd5c81b7eaddd3138adec7f3377/engines/linuxtracker.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.1.x / Python 3.5.0
+| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/6074a7cccb90dfd5c81b7eaddd3138adec7f3377/engines/linuxtracker.py [[📥 Download]]]
+| ✔️ qbt 4.1.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] [http://www.magnetdl.com/ MagnetDL]
 | [https://github.com/nindogo/qbtSearchScripts Ni Ndogo]
 | 1.3
 | 25/Jul<br>2018
-| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/magnetdl.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0
+| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/magnetdl.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] [http://www.magnetdl.com/ MagnetDL with categories]
 | [https://Scare.ca/dl/qBittorrent/ Scare!]
 | 2.0
 | 8/Sep<br>2022
-| [https://Scare.ca/dl/qBittorrent/magnetdl.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.4.4 / Python 3.8.10
+| [https://Scare.ca/dl/qBittorrent/magnetdl.py [[📥 Download]]]
+| ✔️ qbt 4.4.4 / Python 3.8.10
 |-
 | [[https://www.google.com/s2/favicons?domain=anidex.info#.png]] [https://maxitorrent.com/ MaxiTorrent]
 | [https://github.com/joseeloren/qbittorrent-search-plugins joseeloren]
 | 1.25
 | 16/Apr<br>2021
-| [https://raw.githubusercontent.com/joseeloren/search-plugins/master/nova3/engines/maxitorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.5.0
+| [https://raw.githubusercontent.com/joseeloren/search-plugins/master/nova3/engines/maxitorrent.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.5.0
 |-
 | [[https://github.com/iordic/qbittorrent-search-plugins/raw/master/images/icons/mejortorrent.png]] [https://www21.mejortorrent.zip/ MejorTorrent]
 | [https://github.com/iordic/qbittorrent-search-plugins iordic]
 | 1.0
 | 27/Sep<br>2024
-| [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/mejortorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.7 / Python 3.9.5
+| [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/mejortorrent.py [[📥 Download]]]
+| ✔️ qbt 4.6.7 / Python 3.9.5
 |-
 | [[https://www.google.com/s2/favicons?domain=mikanime.tv#.png]] [https://mikanime.tv Mikan Project]
 | [https://github.com/Cycloctane/qBittorrent-plugins Cycloctane]
 | 0.4
 | 08/May<br>/2025
-| [https://raw.githubusercontent.com/Cycloctane/qBittorrent-plugins/master/engines/mikan.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x / Python 3.9.x
+| [https://raw.githubusercontent.com/Cycloctane/qBittorrent-plugins/master/engines/mikan.py [[📥 Download]]]
+| ✔️ qbt 4.5.x / Python 3.9.x
 |-
 | [[https://raw.githubusercontent.com/Cc050511/qBit-search-plugins/main/mikan-pic.png]] [https://mikanani.me mikanani]
 | [https://github.com/Cc050511/qBit-search-plugins Yun]
 | 1.2
 | 11/Feb<br>2024
-| [https://raw.githubusercontent.com/Cc050511/qBit-search-plugins/main/mikanani.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.2 / Python 3.10
+| [https://raw.githubusercontent.com/Cc050511/qBit-search-plugins/main/mikanani.py [[📥 Download]]]
+| ✔️ qbt 4.5.2 / Python 3.10
 |-
 | [[https://www.google.com/s2/favicons?domain=myporn.club#.png]] [https://myporn.club/ My Porn Club]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 09/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/mypornclub.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/mypornclub.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=naranjatorrent.com#.png]] [https://naranjatorrent.com/ naranjatorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/naranjatorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/naranjatorrent.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Images/nekobt.png]] [https://nekobt.to/ nekoBT]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 06/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/nekobt.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/nekobt.py [[📥 Download]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+
 |-
 | [[https://raw.githubusercontent.com/4chenz/pantsu-plugin/master/pantsu.png]] [https://nyaa.pantsu.cat/ Nyaa.Pantsu]
 | [https://github.com/4chenz/pantsu-plugin/ 4chenz]
 | 1.21
 | 02/Jan<br>2021
-| [https://raw.githubusercontent.com/libellula/qbt-plugins/main/pantsu.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0 <br>✖ qbt 4.1.3 (intermittent failure)
+| [https://raw.githubusercontent.com/libellula/qbt-plugins/main/pantsu.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0 <br>✖ qbt 4.1.3 (intermittent failure)
 |-
 | [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaapantsu.png]] [https://nyaa.pantsu.cat/ Nyaa.pantsu]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.3
 | 02/Jan<br>2021
-| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/refs/heads/main/engines/nyaapantsu.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0
+| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/refs/heads/main/engines/nyaapantsu.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaasi.png]] [https://nyaa.si/ Nyaa.si]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.1
 | 01/Mar<br>2019
-| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaasi.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.4.3.1 / Python 3.10.5
+| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaasi.py [[📥 Download]]]
+| ✔️ qbt 4.4.3.1 / Python 3.10.5
 |-
 | [[https://github.com/caiocinel/onlinefix-qbittorrent-plugin/raw/main/onlinefix.png]] [https://online-fix.me/ Online-Fix]
 | [https://github.com/caiocinel/onlinefix-qbittorrent-plugin caiocinel]
 | 1.0
 | 10/Aug<br>2024
-| [https://raw.githubusercontent.com/caiocinel/onlinefix-qbittorrent-plugin/main/onlinefix.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.5 / Python 3.12.4
+| [https://raw.githubusercontent.com/caiocinel/onlinefix-qbittorrent-plugin/main/onlinefix.py [[📥 Download]]]
+| ✔️ qbt 4.6.5 / Python 3.12.4
 |-
 | [[https://pediatorrent.com/images/pelispedia/icon-109x109.png]] [https://pediatorrent.com/ PediaTorrent]
 | [https://github.com/dangar16/pediatorrent-plugin dangar16]
 | 1.0
 | 24/Sep<br>2024
-| [https://raw.githubusercontent.com/dangar16/pediatorrent-plugin/refs/heads/main/pediatorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.5 / Python 3.x
+| [https://raw.githubusercontent.com/dangar16/pediatorrent-plugin/refs/heads/main/pediatorrent.py [[📥 Download]]]
+| ✔️ qbt 4.6.5 / Python 3.x
 |-
 | [[https://www.google.com/s2/favicons?domain=pediatorrent.com#.png]] [https://pediatorrent.com/ PediaTorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 24/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/pediatorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/pediatorrent.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/pirateiro.png]] [https://pirateiro.com/ Pirateiro]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 28/Jul<br>2022
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/pirateiro.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/pirateiro.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://redetorrent.com/icone_site.png]] [https://redetorrent.com/ Rede Torrent]
 | [https://github.com/bebetoh bebetoh]
 | 1.0.0
 | 05/Apr<br>2026
-| [https://gist.githubusercontent.com/bebetoh/b5e1f4731462de9b837f5026617b1d4a/raw/e71d0020078d56d3f7e9a903ca7b4d44774e10f7/redetorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.x / Python 3.11.x
+| [https://gist.githubusercontent.com/bebetoh/b5e1f4731462de9b837f5026617b1d4a/raw/e71d0020078d56d3f7e9a903ca7b4d44774e10f7/redetorrent.py [[📥 Download]]]
+| ✔️ qbt 5.1.x / Python 3.11.x
 |-
 | [[https://github.com/Pireo/hello-world/blob/master/rockbox.png]] [https://rawkbawx.rocks/ RockBox]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 17/Jun<br>2021
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/rockbox.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/rockbox.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://github.com/imDMG/qBt_SE/blob/master/engines/rutor.png]] [http://rutor.info/ Rutor]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 1.17
 | 20/Nov<br>2025
-| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md#rutrackerorg [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.7+
+| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.py [[📥 Download]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md#rutrackerorg [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.7+
 |-
 | [[https://www.google.com/s2/favicons?domain=sktorrent.eu#.png]] [https://sktorrent.eu SkTorrent]
 | [https://github.com/Ashalda/sktorrent-qbt Ashalda]
 | 1.1
 | 27/Dec<br>2025
-| [https://raw.githubusercontent.com/Ashalda/sktorrent-qbt/refs/heads/main/sktorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.x / Python 3.9.x <br>WORKING WITHOUT LOGIN - EVERYTHING EXCEPT XXX AND SOFTWARE
+| [https://raw.githubusercontent.com/Ashalda/sktorrent-qbt/refs/heads/main/sktorrent.py [[📥 Download]]]
+| ✔️ qbt 5.1.x / Python 3.9.x <br>WORKING WITHOUT LOGIN - EVERYTHING EXCEPT XXX AND SOFTWARE
 |-
 | [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.png]] [http://small-games.info/ small-games.info]
 | [https://github.com/hannsen/qbittorrent_search_plugins/ hannsen]
 | 1.00
 | 25/Dec<br>2017
-| [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-small-gamesinfo--smallgamespy [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0
+| [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.py [[📥 Download]]]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-small-gamesinfo--smallgamespy [[📖 Readme]]]
+| ✔️ qbt 4.0.x / Python 3.5.0
 |-
 | [[https://www.google.com/s2/favicons?domain=snowfl.com#.png]] [https://snowfl.com Snowfl]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.3
 | 28/Jul<br>2022
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/snowfl.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5 <br>**READ REPOSITORY NOTES**
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/snowfl.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5 <br>**READ REPOSITORY NOTES**
 |-
 | [[https://www.google.com/s2/favicons?domain=snowfl.com#.png]] [https://snowfl.com Snowfl]
 | [https://github.com/ChocoTonic/snowfl ChocoTonic]
 | 2.1
 | 29/Jun<br>2026
-| [https://github.com/ChocoTonic/snowfl/releases/latest/download/snowfl.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.2.x / Python 3.x
+| [https://github.com/ChocoTonic/snowfl/releases/latest/download/snowfl.py [[📥 Download]]]
+| ✔️ qbt 5.2.x / Python 3.x
 |-
 | [[https://www.google.com/s2/favicons?domain=solidtorrents.to#.png]] [https://solidtorrents.to/ SolidTorrents.to]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 05/Jan/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/solidtorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/solidtorrents.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=subsplease.org#.png]] [https://subsplease.org/ SubsPlease.org]
 | [https://github.com/kli885/qBittorent-SubsPlease-Search-Plugin PlutoMonkey (kli885)]
 | 1.0
 | 07/Sep<br>2024
-| [https://raw.githubusercontent.com/kli885/qBittorent-SubsPlease-Search-Plugin/main/subsplease.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.0 / Python 3.8.x
+| [https://raw.githubusercontent.com/kli885/qBittorent-SubsPlease-Search-Plugin/main/subsplease.py [[📥 Download]]]
+| ✔️ qbt 4.5.0 / Python 3.8.x
 |-
 | [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaasi.png]] [https://sukebei.nyaa.si/ Sukebei (Nyaa)]
 | [https://github.com/vt-idiot/qBit-SukebeiNyaa-plugin vt-idiot]
 | 1.11
 | 21/Jun<br>2022
-| [https://github.com/vt-idiot/qBit-SukebeiNyaa-plugin/raw/master/engines/sukebeisi.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.4.3.1 / Python 3.10.5
+| [https://github.com/vt-idiot/qBit-SukebeiNyaa-plugin/raw/master/engines/sukebeisi.py [[📥 Download]]]
+| ✔️ qbt 4.4.3.1 / Python 3.10.5
 |-
 | [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaasi.png]] [https://sukebei.nyaa.si/ Sukebei Nyaa]
 | [https://github.com/phuongtailtranminh/qBittorrent-Nyaa-Search-Plugin/ phuongtail<br>tranminh]
 | 1.01
 | 19/May<br>2017
-| [https://raw.githubusercontent.com/phuongtailtranminh/qBittorrent-Nyaa-Search-Plugin/master/nyaa.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0
+| [https://raw.githubusercontent.com/phuongtailtranminh/qBittorrent-Nyaa-Search-Plugin/master/nyaa.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/4chenz/pantsu-plugin/master/pantsu.png]] [https://sukebei.pantsu.cat/ Sukebei.Pantsu]
 | [https://github.com/4chenz/pantsu-plugin/ 4chenz]
 | 1.21
 | 02/Jan<br>2021
-| [https://raw.githubusercontent.com/libellula/qbt-plugins/main/sukebei.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0 <br>✖ qbt 4.1.3 (intermittent failure)
+| [https://raw.githubusercontent.com/libellula/qbt-plugins/main/sukebei.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0 <br>✖ qbt 4.1.3 (intermittent failure)
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/thepiratebay.png]] [https://thepiratebay.org/ ThePirateBay]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 13/Nov<br>2021
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/thepiratebay.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/thepiratebay.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/thepiratebay.png]] [https://thepiratebay.org/ ThePirateBay with categories]
 | [https://Scare.ca/dl/qBittorrent Scare!]
 | 2.0
 | 1/Sep<br>2022
-| [https://Scare.ca/dl/qBittorrent/thepiratebay.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.4.4 / Python 3.8.10
+| [https://Scare.ca/dl/qBittorrent/thepiratebay.py [[📥 Download]]]
+| ✔️ qbt 4.4.4 / Python 3.8.10
 |-
 | [[https://camo.githubusercontent.com/21cd2db9f5a7f51900c122a7bbb3e7700ddef168afa4e338de9c7bb0f4100e19/68747470733a2f2f7777772e676f6f676c652e636f6d2f73322f66617669636f6e733f646f6d61696e3d74686572617262672e636f6d232e706e67]] [https://therarbg.com/ The RarBg]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.3
 | 20/Oct/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/therarbg.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/therarbg.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://camo.githubusercontent.com/21cd2db9f5a7f51900c122a7bbb3e7700ddef168afa4e338de9c7bb0f4100e19/68747470733a2f2f7777772e676f6f676c652e636f6d2f73322f66617669636f6e733f646f6d61696e3d74686572617262672e636f6d232e706e67]] [https://therarbg.com/ The RarBg via API]
 | [https://github.com/Sophist-UK/qbittorent_search_engines]
 | 1.0
 | 8/Dec/2026
-| [https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.x.x / Python 3.13.x
+| [https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py [[📥 Download]]]
+| ✔️ qbt 5.x.x / Python 3.13.x
 |-
 | [[https://www.google.com/s2/favicons?domain=tomadivx.net#.png]] [https://tomadivx.net/ TomaDivx]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 07/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/tomadivx.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/tomadivx.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://raw.githubusercontent.com/BrunoReX/qBittorrent-Search-Plugin-TokyoToshokan/master/tokyotoshokan.png]] [https://tokyotosho.info/index.php Tokyo Toshokan]
 | [https://github.com/BrunoReX/qBittorrent-Search-Plugin-TokyoToshokan BrunoReX]
 | 2.3
 | 18/Mar<br>2018
-| [https://raw.githubusercontent.com/BrunoReX/qBittorrent-Search-Plugin-TokyoToshokan/master/tokyotoshokan.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.0.x / Python 3.5.0<br> ❌qbt 4.6+ Will break the plugin system. [https://github.com/qbittorrent/search-plugins/issues/274#issuecomment-2312625898 #274] / [https://github.com/qbittorrent/search-plugins/issues/284#issuecomment-2312601684 #284]
+| [https://raw.githubusercontent.com/BrunoReX/qBittorrent-Search-Plugin-TokyoToshokan/master/tokyotoshokan.py [[📥 Download]]]
+| ✔️ qbt 4.0.x / Python 3.5.0<br> ❌qbt 4.6+ Will break the plugin system. [https://github.com/qbittorrent/search-plugins/issues/274#issuecomment-2312625898 #274] / [https://github.com/qbittorrent/search-plugins/issues/284#issuecomment-2312601684 #284]
 |-
 | [[https://github.com/menegop/qbfrench/blob/master/torrent9.png]] [https://www.torrent9.fm Torrent9]
 | [https://raw.githubusercontent.com/menegop/qbfrench menegop]
 | 2.0
 | 01/Jan<br>2023
-| [https://raw.githubusercontent.com/menegop/qbfrench/master/torrent9.py [[https://github.com/menegop/qbfrench/blob/master/Download.gif]]]
-| ✔ qbt 4.3.6 / Python 3.8
+| [https://raw.githubusercontent.com/menegop/qbfrench/master/torrent9.py [[📥 Download]]]
+| ✔️ qbt 4.3.6 / Python 3.8
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/torrentclaw.png]] [https://torrentclaw.com/ TorrentClaw]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 16/Aug<br>2026
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentclaw.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.x / Python 3.10+ <br>Torznab aggregator (~10 sources). Free API key optional via TORRENTCLAW_API_KEY env var.
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentclaw.py [[📥 Download]]]
+| ✔️ qbt 4.x / Python 3.10+ <br>Torznab aggregator (~10 sources). Free API key optional via TORRENTCLAW_API_KEY env var.
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/torrentdownload.png]] [https://torrentdownload.info/ TorrentDownload]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 28/Jul<br>2022
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentdownload.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentdownload.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://github.com/LightDestory/qBittorrent-Search-Plugins/raw/master/src/engines/torrentdownload.png]] [https://torrentdownload.info/ TorrentDownload with categories]
 | [https://Scare.ca/dl/qBittorrent/ Scare!]
 | 2.0
 | 7/Sep<br>2022
-| [https://Scare.ca/dl/qBittorrent/torrentdownload.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.4.4 / Python 3.8.10
+| [https://Scare.ca/dl/qBittorrent/torrentdownload.py [[📥 Download]]]
+| ✔️ qbt 4.4.4 / Python 3.8.10
 |-
 | [[https://www.google.com/s2/favicons?domain=torrentdownloads.pro#.png]] [https://torrentdownloads.pro/ Torrent Downloads Pro]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 20/Oct/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrentdownloads.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrentdownloads.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=torrenflix.com#.png]] [https://torrenflix.com/ Torrenflix]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 23/Nov/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrenflix.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrenflix.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=torrentgalaxy.to#.png]] [https://torrentgalaxy.to/ TorrentGalaxy]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.08
 | 9/Nov<br>2024
-| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/torrentgalaxy.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.1.6+ / Python 3.11.4
+| [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/torrentgalaxy.py [[📥 Download]]]
+| ✔️ qbt 4.1.6+ / Python 3.11.4
 |-
 | [[https://www.google.com/s2/favicons?domain=traht.org#.png]] [https://traht.org/ TrahT]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 27/Dec/2023
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/traht.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/traht.py [[📥 Download]]]
+| ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [[https://github.com/dominc8/qbittorrent-tsukihime-search-plugin/blob/master/tsukihime_icon.png]] [https://tsukihime.org/ TsukiHime]
 | [https://github.com/dominc8/qbittorrent-tsukihime-search-plugin dominc8]
 | 1.0
 | 02/Aug/2026
-| [https://raw.githubusercontent.com/dominc8/qbittorrent-tsukihime-search-plugin/refs/heads/master/tsukihime.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.2.3 / Python 3.14.6
+| [https://raw.githubusercontent.com/dominc8/qbittorrent-tsukihime-search-plugin/refs/heads/master/tsukihime.py [[📥 Download]]]
+| ✔️ qbt 5.2.3 / Python 3.14.6
 |-
 | [[https://www.google.com/s2/favicons?domain=uindex.org#.png]] [https://uindex.org/ UIndex]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 05/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/uindex.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/uindex.py [[📥 Download]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+
 |-
 | [[https://github.com/msagca/qbittorrent-plugins/blob/main/uniondht_icon.png]] [http://uniondht.org/ UnionDHT]
 | [https://github.com/msagca/qbittorrent-plugins/ msagca]
 | 1.2
 | 09/Oct<br>2024
-| [https://raw.githubusercontent.com/msagca/qbittorrent-plugins/main/uniondht.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0 / Python 3.12
+| [https://raw.githubusercontent.com/msagca/qbittorrent-plugins/main/uniondht.py [[📥 Download]]]
+| ✔️ qbt 5.0 / Python 3.12
 |-
 | [[https://www.google.com/s2/favicons?domain=xxxclub.to#.png]] [https://xxxclub.to/ XXXClub]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.3
 | 29/Oct/2024
-| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/xxxclubto.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.0.x / Python 3.9.x
+| [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/xxxclubto.py [[📥 Download]]]
+| ✔️ qbt 5.0.x / Python 3.9.x
 |-
 | [[https://www.google.com/s2/favicons?domain=yourbittorrent.com#.png]] [https://yourbittorrent.com/ YourBittorrent]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 17/Jun<br>2021
-| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/yourbittorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.8.5
+| [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/yourbittorrent.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.8.5
 |-
 | [[https://github.com/Pireo/hello-world/blob/master/yts.png]] [http://yts.lt/ YTS]
 | [https://codeberg.org/lazulyra/qbit-plugins lazulyra]
 | 1.6
 | 25/Nov<br>2025
-| [https://codeberg.org/lazulyra/qbit-plugins/raw/branch/main/yts/yts.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.6.2 / Python 3.12.0
+| [https://codeberg.org/lazulyra/qbit-plugins/raw/branch/main/yts/yts.py [[📥 Download]]]
+| ✔️ qbt 4.6.2 / Python 3.12.0
 |-
 | 🔍[https://github.com/YGGverse/YGGtracker YGGtracker]
 | [https://github.com/YGGverse/qbittorrent-yggtracker-search-plugin YGGverse]
 | 1.1.0
 | 19/Oct<br>2023
-| [https://raw.githubusercontent.com/YGGverse/qbittorrent-yggtracker-search-plugin/main/yggtracker.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.5.1 / v5.0.0alpha1 / Python 3.11.4 <br>Requires [https://github.com/yggdrasil-network/ Yggdrasil] connection
+| [https://raw.githubusercontent.com/YGGverse/qbittorrent-yggtracker-search-plugin/main/yggtracker.py [[📥 Download]]]
+| ✔️ qbt 4.5.1 / v5.0.0alpha1 / Python 3.11.4 <br>Requires [https://github.com/yggdrasil-network/ Yggdrasil] connection
 |-
 | [[https://i.imgur.com/EiYFI5M.png]] [https://zooqle.skin/ Zooqle]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.10
 | 07/Aug<br>2024
-| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/zooqle.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt v4.6.5 / Python 3.11.1
+| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/zooqle.py [[📥 Download]]]
+| ✔️ qbt v4.6.5 / Python 3.11.1
 |-
 |}
 
@@ -619,202 +619,202 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.30
 | 13/Apr<br>2017
-| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/bakabt.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/MadeOfMagicAndWires/qBit-plugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.3.x / Python 3.9.x
+| [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/bakabt.py [[📥 Download]]]<br>[https://github.com/MadeOfMagicAndWires/qBit-plugins/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.3.x / Python 3.9.x
 |-
 | [[https://raw.githubusercontent.com/swannie-eire/beyondhd-qbittorrent-plugin/main/favicon.png]] [https://beyond-hd.me/ Beyond-HD]
 | [https://github.com/swannie-eire/BeyondHD-Qbittorrent-plugin swannie-eire]
 | 1.1
 | 15/Oct<br>2026
-| [https://raw.githubusercontent.com/swannie-eire/BeyondHD-Qbittorrent-plugin/main/beyondhd.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/swannie-eire/BeyondHD-Qbittorrent-plugin/blob/main/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.x / Python 3.12+<br>Private tracker, requires API key + RSS key
+| [https://raw.githubusercontent.com/swannie-eire/BeyondHD-Qbittorrent-plugin/main/beyondhd.py [[📥 Download]]]<br>[https://github.com/swannie-eire/BeyondHD-Qbittorrent-plugin/blob/main/README.md [[📖 Readme]]]
+| ✔️ qbt 5.x / Python 3.12+<br>Private tracker, requires API key + RSS key
 |-
 | [[https://bitporn.eu/favicon.ico]] [https://bitporn.eu/ BitPorn]
 | [https://github.com/PumpkinPounder/Random-Useful PumpkinPounder]
 | 1.00
 | 23/Aug<br>2026
-| [https://raw.githubusercontent.com/PumpkinPounder/Random-Useful/main/bitporn.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.4 / Python 3.14.x<br>Private tracker, requires login/cookies
+| [https://raw.githubusercontent.com/PumpkinPounder/Random-Useful/main/bitporn.py [[📥 Download]]]
+| ✔️ qbt 5.1.4 / Python 3.14.x<br>Private tracker, requires login/cookies
 |-
 | [[https://www.google.com/s2/favicons?domain=c411.org#.png]] [https://c411.org/ C411]
 | [https://github.com/OptimusKoala/qbittorrent-c411-plugin OptimusKoala]
 | 1.00
 | 21/Mar<br>2026
-| [https://raw.githubusercontent.com/OptimusKoala/qbittorrent-c411-plugin/refs/heads/main/c411.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/OptimusKoala/qbittorrent-c411-plugin/blob/main/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.0.x / Python 3.9+<br>Private tracker, requires API key
+| [https://raw.githubusercontent.com/OptimusKoala/qbittorrent-c411-plugin/refs/heads/main/c411.py [[📥 Download]]]<br>[https://github.com/OptimusKoala/qbittorrent-c411-plugin/blob/main/README.md [[📖 Readme]]]
+| ✔️ qbt 5.0.x / Python 3.9+<br>Private tracker, requires API key
 |-
 | [[https://i.imgur.com/ien7TCt.png]] [https://danishbytes.club DanishBytes]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.50
 | 22/Jul<br>2024
-| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/danishbytes.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt v4.6.5 / Python 3.11.1
+| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/danishbytes.py [[📥 Download]]]
+| ✔️ qbt v4.6.5 / Python 3.11.1
 |-
 | [[https://www.google.com/s2/favicons?domain=filelist.io#.png]] [https://filelist.io FileList]
 | [https://github.com/RaresPNet/filelist_search_plugin RaresPNet]
 | 1.2
 | 25/Mar<br>2026
-| [https://raw.githubusercontent.com/RaresPNet/filelist_search_plugin/main/filelist.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/RaresPNet/filelist_search_plugin/blob/main/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.1.x / Python 3.x
+| [https://raw.githubusercontent.com/RaresPNet/filelist_search_plugin/main/filelist.py [[📥 Download]]]<br>[https://github.com/RaresPNet/filelist_search_plugin/blob/main/README.md [[📖 Readme]]]
+| ✔️ qbt 5.1.x / Python 3.x
 |-
 | [[https://github.com/Ooggle/qbittorrent-search-plugins/raw/master/engines/gazellegames.png]] [https://gazellegames.net GazelleGames]
 | [https://github.com/Ooggle/qbittorrent-search-plugins Ooggle]
 | 1.30
 | 07/Oct<br>2022
-| [https://raw.githubusercontent.com/Ooggle/qbittorrent-search-plugins/master/engines/gazellegames.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/Ooggle/qbittorrent-search-plugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.4.x / Python 3.9+
+| [https://raw.githubusercontent.com/Ooggle/qbittorrent-search-plugins/master/engines/gazellegames.py [[📥 Download]]]<br>[https://github.com/Ooggle/qbittorrent-search-plugins/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.4.x / Python 3.9+
 |-
 | [[https://github.com/txtsd/qB-IPT/raw/master/iptorrents.png]] [https://iptorrents.com IPTorrents]
 | [https://github.com/txtsd/qB-IPT txtsd (qB-IPT)]
 | 1.01
 | 22/Oct<br>2019
-| [https://raw.githubusercontent.com/txtsd/qB-IPT/master/iptorrents.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/txtsd/qB-IPT/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.1.x / Python 3.5.0
+| [https://raw.githubusercontent.com/txtsd/qB-IPT/master/iptorrents.py [[📥 Download]]]<br> [https://github.com/txtsd/qB-IPT/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.1.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.png]] [http://kinozal.tv/ Kinozal]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 2.20
 | 20/Nov<br>2025
-| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.7+
+| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.py [[📥 Download]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.7+
 |-
 | [[https://www.google.com/s2/favicons?domain=lat-team.com#.png]] [https://lat-team.com Lat-Team]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 06/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/latteam.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Lat%E2%80%90team [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/latteam.py [[📥 Download]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Lat%E2%80%90team [[📖 Readme]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
 |-
 | [[https://github.com/bugsbringer/qbit-plugins/blob/master/lostfilm.png]] [https://www.lostfilm.tv/ LostFilm.TV]
 | [https://github.com/bugsbringer/qbit-plugins Bugsbringer]
 | 0.14
 | 13/Jun<br>2020
-| [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/lostfilm.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.5.0
+| [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/lostfilm.py [[📥 Download]]]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.5.0
 |-
 | [[https://www.google.com/s2/favicons?domain=milkie.cc#.png]] [https://milkie.cc Milkie]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 10/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/milkie.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Guia-plugin-Milkie [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/milkie.py [[📥 Download]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Guia-plugin-Milkie [[📖 Readme]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
 |-
 | [[https://raw.githubusercontent.com/darktohka/qbittorrent-plugins/master/resources/ncore.png]] [https://ncore.pro/ nCore]
 | [https://github.com/darktohka/qbittorrent-plugins darktohka]
 | 1.3
 | 16/Feb<br>2021
-| [https://raw.githubusercontent.com/darktohka/qbittorrent-plugins/master/ncore.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/darktohka/qbittorrent-plugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.1.x / Python 3.6+
+| [https://raw.githubusercontent.com/darktohka/qbittorrent-plugins/master/ncore.py [[📥 Download]]]<br> [https://github.com/darktohka/qbittorrent-plugins/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.1.x / Python 3.6+
 |-
 | [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/nnmclub.png]] [https://nnm-club.me/ NoNaMe-Club]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 2.22
 | 20/Nov<br>2025
-| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/nnmclub.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.7+
+| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/nnmclub.py [[📥 Download]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.7+
 |-
 | [[https://raw.githubusercontent.com/TainakaDrums/qbPornolab/master/pornolab.png]] [https://pornolab.net/ Pornolab]
 | [https://github.com/TainakaDrums/qbPornolab TainakaDrums]
 | 1.0
 | 09/Mar<br>2021
-| [https://raw.githubusercontent.com/TainakaDrums/qbPornolab/master/pornolab.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/TainakaDrums/qbPornolab/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.5.0
+| [https://raw.githubusercontent.com/TainakaDrums/qbPornolab/master/pornolab.py [[📥 Download]]]<br> [https://github.com/TainakaDrums/qbPornolab/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.5.0
 |-
 | [[https://raw.githubusercontent.com/MANCrimSon/prowlarr-qbittorrent-plugin/main/prowlarr.png]] [https://github.com/Prowlarr/Prowlarr Prowlarr]
 | [https://github.com/MANCrimSon/prowlarr-qbittorrent-plugin MANCrimSon]
 | 2.4
 | 10/Dec<br>2026
-| [https://raw.githubusercontent.com/MANCrimSon/prowlarr-qbittorrent-plugin/main/prowlarr.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/MANCrimSon/prowlarr-qbittorrent-plugin [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.x / 5.x / Python 3.10+
+| [https://raw.githubusercontent.com/MANCrimSon/prowlarr-qbittorrent-plugin/main/prowlarr.py [[📥 Download]]]<br>[https://github.com/MANCrimSon/prowlarr-qbittorrent-plugin [[📖 Readme]]]
+| ✔️ qbt 4.x / 5.x / Python 3.10+
 |-
 | [[https://i.imgur.com/28j2OFz.png]] [https://redacted.ch Redacted]
 | [https://github.com/evyd13/search-plugins Evyd13]
 | 1.00
 | 10/Oct<br>2021
-| [https://raw.githubusercontent.com/evyd13/search-plugins/master/nova3/engines/redacted_ch.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 4.3.x / Python 3.10.x
+| [https://raw.githubusercontent.com/evyd13/search-plugins/master/nova3/engines/redacted_ch.py [[📥 Download]]]
+| ✔️ qbt 4.3.x / Python 3.10.x
 |-
 | [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutracker.png]] [https://rutracker.org/ RuTracker]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 1.17
 | 20/Nov<br>2025
-| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutracker.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.7+
+| [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutracker.py [[📥 Download]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.7+
 |-
 | [[https://raw.githubusercontent.com/nbusseneau/qBittorrent-RuTracker-plugin/master/rutracker.png]] [https://rutracker.org/ RuTracker]
 | [https://github.com/nbusseneau/qBittorrent-rutracker-plugin nbusseneau]
 | 2.2.1
 | 15/July<br>2026
-| [https://raw.githubusercontent.com/nbusseneau/qBittorrent-rutracker-plugin/master/rutracker.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/nbusseneau/qBittorrent-rutracker-plugin/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.1.x / Python 3.10.x<br/>
+| [https://raw.githubusercontent.com/nbusseneau/qBittorrent-rutracker-plugin/master/rutracker.py [[📥 Download]]]<br>[https://github.com/nbusseneau/qBittorrent-rutracker-plugin/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 5.1.x / Python 3.10.x<br>
 |-
 | [[https://www.google.com/s2/favicons?domain=speedapp.io#.png]] [https://speedapp.io SpeedApp.IO]
 | [https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin miIiano]
 | 1.1
 | 11/Aug<br>2023
-| [https://raw.githubusercontent.com/miIiano/SpeedApp.io-qBittorent-search-plugin/main/speedapp.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.5.x / Python 3.+
+| [https://raw.githubusercontent.com/miIiano/SpeedApp.io-qBittorent-search-plugin/main/speedapp.py [[📥 Download]]]<br>[https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin [[📖 Readme]]]
+| ✔️ qbt 4.5.x / Python 3.+
 |-
 | [[https://www.google.com/s2/favicons?domain=tapochek.net#.png]] [https://tapochek.net/ Tapochek]
 | [https://github.com/MjKey/qBT-SE MjKey]
 | 1.1
 | 13/Aug<br>2025
-| [https://raw.githubusercontent.com/MjKey/qBT-SE/refs/heads/master/enigines/tapochek.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.2.x / Python 3.7+
+| [https://raw.githubusercontent.com/MjKey/qBT-SE/refs/heads/master/enigines/tapochek.py [[📥 Download]]]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md [[📖 Readme]]]
+| ✔️ qbt 4.2.x / Python 3.7+
 |-
 | [[https://i.imgur.com/M5UA6tt.png]] [https://www.torrentleech.org/ TorrentLeech]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.00
 | 06/Aug<br>2024
-| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/torrentleech.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt v4.6.5 / Python 3.11.1
+| [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/torrentleech.py [[📥 Download]]]
+| ✔️ qbt v4.6.5 / Python 3.11.1
 |-
 | [[https://raw.githubusercontent.com/Apologieze/qbittorrent-tr4ket-plugin/refs/heads/main/icon.png]] [https://tr4ker.net/ TR4KER]
 | [https://github.com/Apologieze/qbittorrent-tr4ket-plugin Apologieze]
 | 1.00
 | 11/Sep<br>2026
-| [https://raw.githubusercontent.com/Apologieze/qbittorrent-tr4ket-plugin/refs/heads/main/tr4ker.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br>[https://github.com/Apologieze/qbittorrent-tr4ket-plugin/blob/main/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 5.x / Python 3.9+<br>Semi-private tracker, requires API key
+| [https://raw.githubusercontent.com/Apologieze/qbittorrent-tr4ket-plugin/refs/heads/main/tr4ker.py [[📥 Download]]]<br>[https://github.com/Apologieze/qbittorrent-tr4ket-plugin/blob/main/README.md [[📖 Readme]]]
+| ✔️ qbt 5.x / Python 3.9+<br>Semi-private tracker, requires API key
 |-
 | [[https://www.google.com/s2/favicons?domain=toloka.to#.png]] [https://toloka.to/ Гуртом — торрент-толока]
 | [https://github.com/playday3008 PlayDay]
 | 1.01
 | 19/Dec<br>2025
-| [https://raw.githubusercontent.com/playday3008/qBittorrent-plugins/refs/heads/main/plugins/search/toloka_to.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.x / Python 3.11+
+| [https://raw.githubusercontent.com/playday3008/qBittorrent-plugins/refs/heads/main/plugins/search/toloka_to.py [[📥 Download]]]
+| ✔️ qbt 5.1.x / Python 3.11+
 |-
 | [[https://www.google.com/s2/favicons?domain=unionfansub.com#.png]] [https://torrent.unionfansub.com/ UnionFansub]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 2.0
 | 05/Mar/2026
-| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/unionfansub.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/unionfansub.py [[📥 Download]]]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub [[📖 Readme]]]
+| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
 |-
 | [[https://www.google.com/s2/favicons?domain=unionfansub.com#.png]] [https://torrent.unionfansub.com/ UnionFansub]
 | [https://gitlab.com/CrimsonKoba/qb-search-plugin CrimsonKoba]
 | 1.2
 | 05/Jan<br>2024
-| [https://gitlab.com/CrimsonKoba/qb-search-plugin/-/raw/master/unionfansub.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://gitlab.com/CrimsonKoba/qb-search-plugin [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.5.x / Python 3.+
+| [https://gitlab.com/CrimsonKoba/qb-search-plugin/-/raw/master/unionfansub.py [[📥 Download]]]<br> [https://gitlab.com/CrimsonKoba/qb-search-plugin [[📖 Readme]]]
+| ✔️ qbt 4.5.x / Python 3.+
 |-
 | <img src="https://raw.githubusercontent.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/main/ygg-16x16.ico"> [https://yggapi.eu YggAPI]
 | [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin Laiteux]
 | 1.1
 | 31/Jan<br>2025
-| [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/blob/main/yggapi.py#L13 [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
-| ✔ qbt 4.1.0+ / Python 3.6+
+| [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/blob/main/yggapi.py#L13 [[📥 Download]]]<br> [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin [[📖 Readme]]]
+| ✔️ qbt 4.1.0+ / Python 3.6+
 |-
 | [[https://raw.githubusercontent.com/CravateRouge/qBittorrentSearchPlugins/master/yggtorrent.png]] [https://www.ygg.re/ YggTorrent]
 | [https://github.com/CravateRouge/qBittorrentSearchPlugins CravateRouge]
 | 1.0
 | 25/Nov<br>2019
-| [https://raw.githubusercontent.com/CravateRouge/qBittorrentSearchPlugins/master/yggtorrent.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]<br> [https://github.com/CravateRouge/qBittorrentSearchPlugins/blob/master/README.md [[https://github.com/Pireo/hello-world/blob/master/Help%20book.gif]]]
+| [https://raw.githubusercontent.com/CravateRouge/qBittorrentSearchPlugins/master/yggtorrent.py [[📥 Download]]]<br> [https://github.com/CravateRouge/qBittorrentSearchPlugins/blob/master/README.md [[📖 Readme]]]
 | ❗ Working when DDOS Cloudflare<br>protection is disabled
 |-
 | [[https://www.google.com/s2/favicons?domain=zamunda.rip#.png]] [https://zamunda.rip/ Zamunda.RIP]
 | [https://github.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin Necrosis]
 | 1.0
 | 22/May<br>2026
-| [https://raw.githubusercontent.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin/main/zamundarip.py [[https://raw.githubusercontent.com/Pireo/hello-world/master/Download.gif]]]
-| ✔ qbt 5.1.x / Python 3.9+
+| [https://raw.githubusercontent.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin/main/zamundarip.py [[📥 Download]]]
+| ✔️ qbt 5.1.x / Python 3.9+
 |}
