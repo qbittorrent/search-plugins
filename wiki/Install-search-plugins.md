@@ -1,11 +1,11 @@
-# How to Install Search Plugins for qBittorrent (v3.1.10 or Later)
+# How to Install Search Plugins for qBittorrent (`v3.1.10` or Later)
 
 > [!IMPORTANT]
 > ⚠️ **Security warning** \
 > Search plugins are Python scripts (third-party code). They are not guaranteed to be safe. Install only from sources you trust, and review the script before installing.
 
 1. Open the [Unofficial Search Plugins page](https://github.com/qbittorrent/search-plugins/wiki/Unofficial-search-plugins).
-   1. Under the `Download link` column, click the plugin's [`📥 Download`](#) link.
+   1. Under the `Download link` column, click the plugin's [`📥 Download`](#) link. <!-- rumdl-disable-line MD042 -->
    2. Save the `.py` file to a temporary location on your computer.
 2. In qBittorrent:
    In the main window, click `View` -> `Search Engine` to show the `Search` tab.
