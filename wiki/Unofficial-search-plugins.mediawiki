@@ -23,6 +23,15 @@ The minimum supported Python version (across all platforms) is specified at [htt
 !  Last update
 !  Download link
 !  Comments
+<!-- Entry template, every entry must follow this format
+|-
+| [SiteURL [[SiteFaviconURL]] SiteName]
+| [PluginRepositoryURL PluginAuthorName]
+| x.y
+| dd MMM<br>yyyy
+| [PluginDownloadURL 📥&nbsp;Download]
+|
+-->
 |-
 | [https://academictorrents.com/ [[https://www.google.com/s2/favicons?domain=academictorrents.com#.png]] Academic Torrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -579,6 +588,15 @@ The minimum supported Python version (across all platforms) is specified at [htt
 !  Last update
 !  Download link
 !  Comments
+<!-- Entry template, every entry must follow this format
+|-
+| [SiteURL [[SiteFaviconURL]] SiteName]
+| [PluginRepositoryURL PluginAuthorName]
+| x.y
+| dd MMM<br>yyyy
+| [PluginDownloadURL 📥&nbsp;Download<br>[ReadmeURL 📖&nbsp;Readme]
+|
+-->
 |-
 | [https://bakabt.me [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/bakabt.png]] BakaBT]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
