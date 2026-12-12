@@ -8,7 +8,7 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 * If you wrote one, you're welcome to add it to these tables. Please keep the list sorted by <code>Search Engine</code> name.
 * '''If you experience issues with any of the plugins posted here, please report to the author directly.''' In case the author is unresponsive, you can try to fix it yourself. Then you can edit this wiki page and update the link to your fixed plugin.
 * The plugins shown as ❌ or ❗ will result in the slowdown and malfunction of other plugins as well, hence the use of these plugins is strongly discouraged.
-* Avoid using Google's service (https://www.google.com/s2/favicons) to fetch favicons, because it sends requests to their servers. It is recommended to host the favicon in your repository.
+* Host favicons directly in your repository. Do '''''not''''' fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.
 
 ⚠️ We removed support for Python 2. Please upgrade to Python 3 to continue using the search function.
 The minimum supported Python version (across all platforms) is specified at [https://github.com/qbittorrent/qBittorrent/blob/master/INSTALL#L21-L23 here].
@@ -33,7 +33,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |
 -->
 |-
-| [https://academictorrents.com/ [[https://www.google.com/s2/favicons?domain=academictorrents.com#.png]] Academic Torrents]
+| [https://academictorrents.com/ Academic Torrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.2
 | 19 Mar<br>2023
@@ -54,7 +54,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.py 📥&nbsp;Download]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-ali213net--ali213py 📖&nbsp;Readme]
 | ✔️ qbt 4.1.x / Python 3.5.0 <br>❗ qbt 4.3.0.1 / Python 3.9
 |-
-| [http://anidex.info/ [[https://www.google.com/s2/favicons?domain=anidex.info#.png]] anidex.info]
+| [http://anidex.info/ anidex.info]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.02
 | 06 Jul<br>2019
@@ -75,7 +75,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/Phlexis96/qBitTorrent-animetosho-search-plugin/main/animetosho.py 📥&nbsp;Download]
 | ✔️ qbt 4.x / 5.x / Python 3.x
 |-
-| [https://apachetorrent.com/ [[https://www.google.com/s2/favicons?domain=apachetorrent.com#.png]] Apache Torrent]
+| [https://apachetorrent.com/ Apache Torrent]
 | [https://github.com/bebetoh bebetoh]
 | 1.0.0
 | 05 Apr<br>2026
@@ -89,35 +89,35 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/nklido/qBittorrent_search_engines/master/engines/audiobookbay.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.12.x
 |-
-| [https://bitsearch.to/ [[https://www.google.com/s2/favicons?domain=bitsearch.to#.png]] Bit Search]
+| [https://bitsearch.to/ Bit Search]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 13 Apr<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/bitsearch.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
-| [https://bt4gprx.com/ [[https://www.google.com/s2/favicons?domain=bt4gprx.com#.png]] bt4gprx]
+| [https://bt4gprx.com/ bt4gprx]
 | [https://github.com/TuckerWarlock/qbittorrent-search-plugins TuckerWarlock]
 | 2.0
 | 27 Aug<br>2023
 | [https://raw.githubusercontent.com/TuckerWarlock/qbittorrent-search-plugins/main/bt4gprx.com/bt4gprx.py 📥&nbsp;Download]
 | ✔️ qbt 4.5.x / Python 3.10.x<br>❗ Working when DDOS Cloudflare<br>protection is disabled
 |-
-| [https://btdig.com/ [[https://www.google.com/s2/favicons?domain=btdig.com#.png]] btdig]
+| [https://btdig.com/ btdig]
 | [https://github.com/galaris/BTDigg-qBittorrent-plugin galaris]
 | 1.1
 | 24 Jul<br>2024
 | [https://raw.githubusercontent.com/galaris/BTDigg-qBittorrent-plugin/main/btdig.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.4 / Python 3.9.x
 |-
-| [https://calidadtorrent.com/ [[https://www.google.com/s2/favicons?domain=calidadtorrent.com#.png]] CalidadTorrent]
+| [https://calidadtorrent.com/ CalidadTorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 24 Nov<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/calidadtorrent.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.9.x
 |-
-| [https://cloudtorrents.com/ [[https://www.google.com/s2/favicons?domain=cloudtorrents.com#.png]] CloudTorrents]
+| [https://cloudtorrents.com/ CloudTorrents]
 | [https://github.com/elazar elazar]
 | 1.0
 | 31 Dec<br>2024
@@ -138,7 +138,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/darklibria.py 📥&nbsp;Download]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.5.0
 |-
-| [https://divxtotal.wtf/ [[https://www.google.com/s2/favicons?domain=divxtotal.wtf#.png]] divxtotal]
+| [https://divxtotal.wtf/ divxtotal]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07 Nov<br>2024
@@ -146,14 +146,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | ✔️ qbt 5.0.x / Python 3.9.x
 |-
 
-| [https://share.dmhy.org/ [[https://i.imgur.com/2QEr3r0.png]] DMHY]
+| [https://share.dmhy.org/ DMHY]
 | [https://github.com/ZH1637/dmhy ZH]
 | 1.0
 | 25 Nov<br>2023
 | [https://raw.githubusercontent.com/ZH1637/dmhy/main/dmhy.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.10.0
 |-
-| [https://share.dmhy.org/ [[https://i.imgur.com/2QEr3r0.png]] DMHY]
+| [https://share.dmhy.org/ DMHY]
 | [https://github.com/diazchika/dmhy dchika]
 | 1.0
 | 08 Jul<br>2024
@@ -174,7 +174,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/dangar16/dontorrent-plugin/main/dontorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.5 / Python 3.9.7
 |-
-| [https://dontorrent.equipment/ [[https://www.google.com/s2/favicons?domain=dontorrent.equipment#.png]] dontorrent]
+| [https://dontorrent.equipment/ dontorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07 Nov<br>2024
@@ -188,14 +188,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/elitetorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.7 / Python 3.9.5
 |-
-| [https://esmeraldatorrent.com/ [[https://www.google.com/s2/favicons?domain=esmeraldatorrent.com#.png]] esmeraldatorrent]
+| [https://esmeraldatorrent.com/ esmeraldatorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07 Nov<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/esmeraldatorrent.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.9.x
 |-
-| [https://eztvx.to/ [[https://www.google.com/s2/favicons?domain=eztvx.to#.png]] EZTV]
+| [https://eztvx.to/ EZTV]
 | [https://github.com/DrPurp/eztvx-qbittorrent-plugin DrPurp]
 | 2.00
 | 18 Apr<br>2026
@@ -216,7 +216,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/glotorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.5 / Python 3.8.5
 |-
-| [https://gog-games.to/ [[https://gog-games.to/favicon-16x16.png]] Gog-games]
+| [https://gog-games.to/ Gog-games]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 10 Mar<br>2026
@@ -251,7 +251,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
-| [http://linuxtracker.org/ [[https://www.google.com/s2/favicons?domain=linuxtracker.org#.png]] Linux Tracker]
+| [http://linuxtracker.org/ Linux Tracker]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.00
 | 12 Apr<br>2017
@@ -272,7 +272,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://Scare.ca/dl/qBittorrent/magnetdl.py 📥&nbsp;Download]
 | ✔️ qbt 4.4.4 / Python 3.8.10
 |-
-| [https://maxitorrent.com/ [[https://www.google.com/s2/favicons?domain=anidex.info#.png]] MaxiTorrent]
+| [https://maxitorrent.com/ MaxiTorrent]
 | [https://github.com/joseeloren/qbittorrent-search-plugins joseeloren]
 | 1.25
 | 16 Apr<br>2021
@@ -286,7 +286,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/engines/mejortorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.7 / Python 3.9.5
 |-
-| [https://mikanime.tv [[https://www.google.com/s2/favicons?domain=mikanime.tv#.png]] Mikan Project]
+| [https://mikanime.tv Mikan Project]
 | [https://github.com/Cycloctane/qBittorrent-plugins Cycloctane]
 | 0.4
 | 08 May<br>2025
@@ -300,14 +300,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/Cc050511/qBit-search-plugins/main/mikanani.py 📥&nbsp;Download]
 | ✔️ qbt 4.5.2 / Python 3.10
 |-
-| [https://myporn.club/ [[https://www.google.com/s2/favicons?domain=myporn.club#.png]] My Porn Club]
+| [https://myporn.club/ My Porn Club]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 09 Nov<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/mypornclub.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
-| [https://naranjatorrent.com/ [[https://www.google.com/s2/favicons?domain=naranjatorrent.com#.png]] naranjatorrent]
+| [https://naranjatorrent.com/ naranjatorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 07 Nov<br>2024
@@ -342,14 +342,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/caiocinel/onlinefix-qbittorrent-plugin/main/onlinefix.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.5 / Python 3.12.4
 |-
-| [https://pediatorrent.com/ [[https://pediatorrent.com/images/pelispedia/icon-109x109.png]] PediaTorrent]
+| [https://pediatorrent.com/ PediaTorrent]
 | [https://github.com/dangar16/pediatorrent-plugin dangar16]
 | 1.0
 | 24 Sep<br>2024
 | [https://raw.githubusercontent.com/dangar16/pediatorrent-plugin/refs/heads/main/pediatorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.5 / Python 3.x
 |-
-| [https://pediatorrent.com/ [[https://www.google.com/s2/favicons?domain=pediatorrent.com#.png]] PediaTorrent]
+| [https://pediatorrent.com/ PediaTorrent]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 24 Nov<br>2024
@@ -363,7 +363,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/pirateiro.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
-| [https://redetorrent.com/ [[https://redetorrent.com/icone_site.png]] Rede Torrent]
+| [https://redetorrent.com/ Rede Torrent]
 | [https://github.com/bebetoh bebetoh]
 | 1.0.0
 | 05 Apr<br>2026
@@ -384,7 +384,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.py 📥&nbsp;Download]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md#rutrackerorg 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.7+
 |-
-| [https://sktorrent.eu [[https://www.google.com/s2/favicons?domain=sktorrent.eu#.png]] SkTorrent]
+| [https://sktorrent.eu SkTorrent]
 | [https://github.com/Ashalda/sktorrent-qbt Ashalda]
 | 1.1
 | 27 Dec<br>2025
@@ -398,28 +398,28 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.py 📥&nbsp;Download]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-small-gamesinfo--smallgamespy 📖&nbsp;Readme]
 | ✔️ qbt 4.0.x / Python 3.5.0
 |-
-| [https://snowfl.com [[https://www.google.com/s2/favicons?domain=snowfl.com#.png]] Snowfl]
+| [https://snowfl.com Snowfl]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.3
 | 28 Jul<br>2022
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/snowfl.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5 <br>**READ REPOSITORY NOTES**
 |-
-| [https://snowfl.com [[https://www.google.com/s2/favicons?domain=snowfl.com#.png]] Snowfl]
+| [https://snowfl.com Snowfl]
 | [https://github.com/ChocoTonic/snowfl ChocoTonic]
 | 2.1
 | 29 Jun<br>2026
 | [https://github.com/ChocoTonic/snowfl/releases/latest/download/snowfl.py 📥&nbsp;Download]
 | ✔️ qbt 5.2.x / Python 3.x
 |-
-| [https://solidtorrents.to/ [[https://www.google.com/s2/favicons?domain=solidtorrents.to#.png]] SolidTorrents.to]
+| [https://solidtorrents.to/ SolidTorrents.to]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 05 Jan<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/solidtorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
-| [https://subsplease.org/ [[https://www.google.com/s2/favicons?domain=subsplease.org#.png]] SubsPlease.org]
+| [https://subsplease.org/ SubsPlease.org]
 | [https://github.com/kli885/qBittorent-SubsPlease-Search-Plugin PlutoMonkey (kli885)]
 | 1.0
 | 07 Sep<br>2024
@@ -468,7 +468,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py 📥&nbsp;Download]
 | ✔️ qbt 5.x.x / Python 3.13.x
 |-
-| [https://tomadivx.net/ [[https://www.google.com/s2/favicons?domain=tomadivx.net#.png]] TomaDivx]
+| [https://tomadivx.net/ TomaDivx]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 07 Nov<br>2024
@@ -510,21 +510,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://Scare.ca/dl/qBittorrent/torrentdownload.py 📥&nbsp;Download]
 | ✔️ qbt 4.4.4 / Python 3.8.10
 |-
-| [https://torrentdownloads.pro/ [[https://www.google.com/s2/favicons?domain=torrentdownloads.pro#.png]] Torrent Downloads Pro]
+| [https://torrentdownloads.pro/ Torrent Downloads Pro]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.1
 | 20 Oct<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrentdownloads.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
-| [https://torrentgalaxy.to/ [[https://www.google.com/s2/favicons?domain=torrentgalaxy.to#.png]] TorrentGalaxy]
+| [https://torrentgalaxy.to/ TorrentGalaxy]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.08
 | 09 Nov<br>2024
 | [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/torrentgalaxy.py 📥&nbsp;Download]
 | ✔️ qbt 4.1.6+ / Python 3.11.4
 |-
-| [https://traht.org/ [[https://www.google.com/s2/favicons?domain=traht.org#.png]] TrahT]
+| [https://traht.org/ TrahT]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 27 Dec<br>2023
@@ -538,14 +538,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/dominc8/qbittorrent-tsukihime-search-plugin/refs/heads/master/tsukihime.py 📥&nbsp;Download]
 | ✔️ qbt 5.2.3 / Python 3.14.6
 |-
-| [https://xxxclub.to/ [[https://www.google.com/s2/favicons?domain=xxxclub.to#.png]] XXXClub]
+| [https://xxxclub.to/ XXXClub]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.3
 | 29 Oct<br>2024
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/xxxclubto.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.9.x
 |-
-| [https://yourbittorrent.com/ [[https://www.google.com/s2/favicons?domain=yourbittorrent.com#.png]] YourBittorrent]
+| [https://yourbittorrent.com/ YourBittorrent]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 17 Jun<br>2021
@@ -566,7 +566,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/YGGverse/qbittorrent-yggtracker-search-plugin/main/yggtracker.py 📥&nbsp;Download]
 | ✔️ qbt 4.5.1 / v5.0.0alpha1 / Python 3.11.4 <br>Requires [https://github.com/yggdrasil-network/ Yggdrasil] connection
 |-
-| [https://zooqle.skin/ [[https://i.imgur.com/EiYFI5M.png]] Zooqle]
+| [https://zooqle.skin/ Zooqle]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.10
 | 07 Aug<br>2024
@@ -612,21 +612,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/swannie-eire/BeyondHD-Qbittorrent-plugin/main/beyondhd.py 📥&nbsp;Download]<br>[https://github.com/swannie-eire/BeyondHD-Qbittorrent-plugin/blob/main/README.md 📖&nbsp;Readme]
 | ✔️ qbt 5.x / Python 3.12+<br>Private tracker, requires API key + RSS key
 |-
-| [https://c411.org/ [[https://www.google.com/s2/favicons?domain=c411.org#.png]] C411]
+| [https://c411.org/ C411]
 | [https://github.com/OptimusKoala/qbittorrent-c411-plugin OptimusKoala]
 | 1.00
 | 21 Mar<br>2026
 | [https://raw.githubusercontent.com/OptimusKoala/qbittorrent-c411-plugin/refs/heads/main/c411.py 📥&nbsp;Download]<br>[https://github.com/OptimusKoala/qbittorrent-c411-plugin/blob/main/README.md 📖&nbsp;Readme]
 | ✔️ qbt 5.0.x / Python 3.9+<br>Private tracker, requires API key
 |-
-| [https://danishbytes.club [[https://i.imgur.com/ien7TCt.png]] DanishBytes]
+| [https://danishbytes.club DanishBytes]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.50
 | 22 Jul<br>2024
 | [https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/danishbytes.py 📥&nbsp;Download]
 | ✔️ qbt v4.6.5 / Python 3.11.1
 |-
-| [https://filelist.io [[https://www.google.com/s2/favicons?domain=filelist.io#.png]] FileList]
+| [https://filelist.io FileList]
 | [https://github.com/RaresPNet/filelist_search_plugin RaresPNet]
 | 1.2
 | 25 Mar<br>2026
@@ -654,7 +654,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.py 📥&nbsp;Download]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.7+
 |-
-| [https://lat-team.com [[https://www.google.com/s2/favicons?domain=lat-team.com#.png]] Lat-Team]
+| [https://lat-team.com Lat-Team]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 06 Mar<br>2026
@@ -668,7 +668,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/lostfilm.py 📥&nbsp;Download]<br> [https://github.com/bugsbringer/qbit-plugins/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.5.0
 |-
-| [https://milkie.cc [[https://www.google.com/s2/favicons?domain=milkie.cc#.png]] Milkie]
+| [https://milkie.cc Milkie]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 1.0
 | 10 Mar<br>2026
@@ -696,7 +696,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/MANCrimSon/prowlarr-qbittorrent-plugin/main/prowlarr.py 📥&nbsp;Download]<br>[https://github.com/MANCrimSon/prowlarr-qbittorrent-plugin 📖&nbsp;Readme]
 | ✔️ qbt 4.x / 5.x / Python 3.10+
 |-
-| [https://redacted.ch [[https://i.imgur.com/28j2OFz.png]] Redacted]
+| [https://redacted.ch Redacted]
 | [https://github.com/evyd13/search-plugins Evyd13]
 | 1.00
 | 10 Oct<br>2021
@@ -717,21 +717,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/nbusseneau/qBittorrent-rutracker-plugin/master/rutracker.py 📥&nbsp;Download]<br>[https://github.com/nbusseneau/qBittorrent-rutracker-plugin/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 5.1.x / Python 3.10.x<br>
 |-
-| [https://speedapp.io [[https://www.google.com/s2/favicons?domain=speedapp.io#.png]] SpeedApp.IO]
+| [https://speedapp.io SpeedApp.IO]
 | [https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin miIiano]
 | 1.1
 | 11 Aug<br>2023
 | [https://raw.githubusercontent.com/miIiano/SpeedApp.io-qBittorent-search-plugin/main/speedapp.py 📥&nbsp;Download]<br>[https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin 📖&nbsp;Readme]
 | ✔️ qbt 4.5.x / Python 3.+
 |-
-| [https://tapochek.net/ [[https://www.google.com/s2/favicons?domain=tapochek.net#.png]] Tapochek]
+| [https://tapochek.net/ Tapochek]
 | [https://github.com/MjKey/qBT-SE MjKey]
 | 1.1
 | 13 Aug<br>2025
 | [https://raw.githubusercontent.com/MjKey/qBT-SE/refs/heads/master/enigines/tapochek.py 📥&nbsp;Download]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.7+
 |-
-| [https://www.torrentleech.org/ [[https://i.imgur.com/M5UA6tt.png]] TorrentLeech]
+| [https://www.torrentleech.org/ TorrentLeech]
 | [https://github.com/444995/qbit-search-plugins 444995]
 | 1.00
 | 06 Aug<br>2024
@@ -745,21 +745,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/Apologieze/qbittorrent-tr4ket-plugin/refs/heads/main/tr4ker.py 📥&nbsp;Download]<br>[https://github.com/Apologieze/qbittorrent-tr4ket-plugin/blob/main/README.md 📖&nbsp;Readme]
 | ✔️ qbt 5.x / Python 3.9+<br>Semi-private tracker, requires API key
 |-
-| [https://toloka.to/ [[https://www.google.com/s2/favicons?domain=toloka.to#.png]] Гуртом — торрент-толока]
+| [https://toloka.to/ Гуртом — торрент-толока]
 | [https://github.com/playday3008 PlayDay]
 | 1.01
 | 19 Dec<br>2025
 | [https://raw.githubusercontent.com/playday3008/qBittorrent-plugins/refs/heads/main/plugins/search/toloka_to.py 📥&nbsp;Download]
 | ✔️ qbt 5.1.x / Python 3.11+
 |-
-| [https://torrent.unionfansub.com/ [[https://www.google.com/s2/favicons?domain=unionfansub.com#.png]] UnionFansub]
+| [https://torrent.unionfansub.com/ UnionFansub]
 | [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda tolotp]
 | 2.0
 | 05 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/unionfansub.py 📥&nbsp;Download]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub 📖&nbsp;Readme]
 | ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
 |-
-| [https://torrent.unionfansub.com/ [[https://www.google.com/s2/favicons?domain=unionfansub.com#.png]] UnionFansub]
+| [https://torrent.unionfansub.com/ UnionFansub]
 | [https://gitlab.com/CrimsonKoba/qb-search-plugin CrimsonKoba]
 | 1.2
 | 05 Jan<br>2024
@@ -780,7 +780,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/CravateRouge/qBittorrentSearchPlugins/master/yggtorrent.py 📥&nbsp;Download]<br> [https://github.com/CravateRouge/qBittorrentSearchPlugins/blob/master/README.md 📖&nbsp;Readme]
 | ❗ Working when DDOS Cloudflare<br>protection is disabled
 |-
-| [https://zamunda.rip/ [[https://www.google.com/s2/favicons?domain=zamunda.rip#.png]] Zamunda.RIP]
+| [https://zamunda.rip/ Zamunda.RIP]
 | [https://github.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin Necrosis]
 | 1.0
 | 22 May<br>2026
