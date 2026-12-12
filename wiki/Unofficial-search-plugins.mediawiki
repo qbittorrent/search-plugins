@@ -462,7 +462,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
 | [https://therarbg.com/ [[https://github.com/Sophist-UK/qbittorent_search_engines/blob/main/icons/therarbg_16.png]] The RarBg via API]
-| [https://github.com/Sophist-UK/qbittorent_search_engines]
+| [https://github.com/Sophist-UK/qbittorent_search_engines Sophist-UK]
 | 1.0
 | 08 Dec<br>2026
 | [https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py 📥&nbsp;Download]
