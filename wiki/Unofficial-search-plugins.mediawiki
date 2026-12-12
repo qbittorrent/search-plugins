@@ -47,21 +47,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/nishizhen/qBit-search-plugins/main/acgrip.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.10+
 |-
-| [http://down.ali213.net/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.png]] ali213.net]
+| [https://down.ali213.net/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.png]] ali213.net]
 | [https://github.com/hannsen/qbittorrent_search_plugins/ hannsen]
 | 1.00
 | 25 Dec<br>2017
 | [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.py 📥&nbsp;Download]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-ali213net--ali213py 📖&nbsp;Readme]
 | ✔️ qbt 4.1.x / Python 3.5.0 <br>❗ qbt 4.3.0.1 / Python 3.9
 |-
-| [http://anidex.info/ 🌐 anidex.info]
+| [https://anidex.info/ 🌐 anidex.info]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.02
 | 06 Jul<br>2019
 | [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/anidex.py 📥&nbsp;Download]
 | ✔️ qbt 4.1.x / Python 3.5.0
 |-
-| [http://animetosho.org/ [[https://raw.githubusercontent.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/main/screenshots/animetosho.png]] Anime Tosho]
+| [https://animetosho.org/ [[https://raw.githubusercontent.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/main/screenshots/animetosho.png]] Anime Tosho]
 | [https://github.com/AlaaBrahim AlaaBrahim]
 | 1.1.0
 | 14 Nov<br>2024
@@ -124,7 +124,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/elazar/qbittorrent-search-plugins/refs/heads/add-cloudtorrents-plugin/nova3/engines/cloudtorrents.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.3 / Python 3.9.0
 |-
-| [http://www.cpasbien.moe [[https://raw.githubusercontent.com/menegop/qbfrench/master/cpasbien.png]] Cpasbien]
+| [https://www.cpasbien.moe [[https://raw.githubusercontent.com/menegop/qbfrench/master/cpasbien.png]] Cpasbien]
 | [https://github.com/MarcBresson/cpasbien MarcBresson]
 | 2.2
 | 24 Dec<br>2023
@@ -251,21 +251,21 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
-| [http://linuxtracker.org/ 🌐 Linux Tracker]
+| [https://linuxtracker.org/ 🌐 Linux Tracker]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.00
 | 12 Apr<br>2017
 | [https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/6074a7cccb90dfd5c81b7eaddd3138adec7f3377/engines/linuxtracker.py 📥&nbsp;Download]
 | ✔️ qbt 4.1.x / Python 3.5.0
 |-
-| [http://www.magnetdl.com/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] MagnetDL]
+| [https://www.magnetdl.com/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] MagnetDL]
 | [https://github.com/nindogo/qbtSearchScripts Ni Ndogo]
 | 1.3
 | 25 Jul<br>2018
 | [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/magnetdl.py 📥&nbsp;Download]
 | ✔️ qbt 4.0.x / Python 3.5.0
 |-
-| [http://www.magnetdl.com/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] MagnetDL with categories]
+| [https://www.magnetdl.com/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/00e876a51f2cb45ee22071c56fc7ba52dc117721/magnetdl.png]] MagnetDL with categories]
 | [https://Scare.ca/dl/qBittorrent/ Scare!]
 | 2.0
 | 08 Sep<br>2022
@@ -377,7 +377,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/rockbox.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
-| [http://rutor.info/ [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.png]] Rutor]
+| [https://rutor.info/ [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.png]] Rutor]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 1.17
 | 20 Nov<br>2025
@@ -391,7 +391,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/Ashalda/sktorrent-qbt/refs/heads/main/sktorrent.py 📥&nbsp;Download]
 | ✔️ qbt 5.1.x / Python 3.9.x <br>WORKING WITHOUT LOGIN - EVERYTHING EXCEPT XXX AND SOFTWARE
 |-
-| [http://small-games.info/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.png]] small-games]
+| [https://small-games.info/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.png]] small-games]
 | [https://github.com/hannsen/qbittorrent_search_plugins/ hannsen]
 | 1.00
 | 25 Dec<br>2017
@@ -552,7 +552,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/yourbittorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
-| [http://yts.lt/ [[https://raw.githubusercontent.com/Pireo/hello-world/master/yts.png]] YTS]
+| [https://yts.lt/ [[https://raw.githubusercontent.com/Pireo/hello-world/master/yts.png]] YTS]
 | [https://codeberg.org/lazulyra/qbit-plugins lazulyra]
 | 1.6
 | 25 Nov<br>2025
@@ -647,7 +647,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/txtsd/qB-IPT/master/iptorrents.py 📥&nbsp;Download]<br> [https://github.com/txtsd/qB-IPT/blob/master/README.md 📖&nbsp;Readme]
 | ✔️ qbt 4.1.x / Python 3.5.0
 |-
-| [http://kinozal.tv/ [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.png]] Kinozal]
+| [https://kinozal.tv/ [[https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/kinozal.png]] Kinozal]
 | [https://github.com/imDMG/qBt_SE imDMG]
 | 2.20
 | 20 Nov<br>2025
