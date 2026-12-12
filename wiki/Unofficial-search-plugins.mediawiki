@@ -20,8 +20,8 @@ The minimum supported Python version (across all platforms) is specified at [htt
 !  Search Engine
 !  Author (Repository)
 !  Version
-!  Last update
-!  Download link
+!  Last Update
+!  Download Link
 !  Comments
 <!-- Entry template, every entry must follow this format
 |-
@@ -585,8 +585,8 @@ The minimum supported Python version (across all platforms) is specified at [htt
 !  Search Engine
 !  Author (Repository)
 !  Version
-!  Last update
-!  Download link
+!  Last Update
+!  Download Link
 !  Comments
 <!-- Entry template, every entry must follow this format
 |-
