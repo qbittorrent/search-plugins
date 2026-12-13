@@ -1,14 +1,15 @@
 Here you can find unofficial search engine plugins for qBittorrent that are made available by the community
 
 == Read First ==
-* Note that Python plugins/scripts are, by its nature, not considered to be safe. Therefore any use of the unofficial plugins is at your own risk. It is a good practice to audit/take a look at the plugin/script before you install.
+* '''Search plugins are Python scripts (third-party code). They are not guaranteed to be safe. Install only from sources you trust, and review the script before installing.'''
 * To install search engine plugins, follow [[Install-search-plugins#steps-to-install-search-plugins-qbittorrent-version-3110-or-more-recent|this tutorial]].
 * To request search plugins not listed in this page, update [[Request-unofficial-search-plugin|this page]].
 * To write your own search plugins, please follow [[How-to-write-a-search-plugin|this tutorial]].
-* If you wrote one, you're welcome to add it to these tables. Please keep the list sorted by <code>Search Engine</code> name.
-* '''If you experience issues with any of the plugins posted here, please report to the author directly.''' In case the author is unresponsive, you can try to fix it yourself. Then you can edit this wiki page and update the link to your fixed plugin.
+* If you wrote one, you're welcome to add it to these tables.
+* '''Please keep the list sorted by <code>Search Engine</code> name.'''
+* '''If a plugin listed here has issues, report them directly to the author.'''<br>If the author is unresponsive, feel free to fix the plugin yourself and update its link on this wiki page.
 * The plugins shown as ❌ or ❗ will result in the slowdown and malfunction of other plugins as well, hence the use of these plugins is strongly discouraged.
-* Host favicons directly in your repository. Do '''''not''''' fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.
+* Host favicons directly in your repository.<br>Do not fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.<br>Due to limited GitHub support, the only supported formats are <code>.png</code> and <code>.jpg</code>. <code>.ico</code> is not supported.
 
 ⚠️ We removed support for Python 2. Please upgrade to Python 3 to continue using the search function.
 The minimum supported Python version (across all platforms) is specified at [https://github.com/qbittorrent/qBittorrent/blob/master/INSTALL#L21-L23 here].
