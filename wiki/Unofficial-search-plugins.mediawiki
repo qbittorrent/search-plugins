@@ -35,7 +35,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |-
 | [https://dht.pp.ua/ [[https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.png]] !AiO!]
 | [https://github.com/OAI-Author/AiO OAI-Author]
-| 1.0.1
+| 1.1.0
 | 12 Dec<br>2026
 | [https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO#readme 📖&nbsp;Readme]
 | ✔️ qbt 5.0+ / Python 3.9+<br>All-in-one search across 70+ trackers and DHT. No duplicates!
