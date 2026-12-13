@@ -33,7 +33,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |
 -->
 |-
-| [https://dht.pp.ua/ [[https://dht.pp.ua/plugin/aio.ico]] !AiO!]
+| [https://dht.pp.ua/ [[https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.ico]] !AiO!]
 | [https://github.com/OAI-Author/AiO OAI-Author]
 | 1.1.0
 | 12 Dec<br>2026
