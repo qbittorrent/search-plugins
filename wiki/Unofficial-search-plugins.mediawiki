@@ -33,12 +33,12 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |
 -->
 |-
-| [https://dht.pp.ua/ [[https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.png]] !AiO!]
-| [https://github.com/OAI-Author/AiO OAI-Author]
-| 1.1.0
-| 12 Dec<br>2026
-| [https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO#readme 📖&nbsp;Readme]
-| ✔️ qbt 5.0+ / Python 3.9+<br>All-in-one search across 70+ trackers and DHT. No duplicates!
+| [[https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.png]] [https://github.com/OAI-Author/AiO-Free AiO-Free]
+| [https://github.com/OAI-Author/AiO-Free OAI-Author]
+| 1.0.0
+| 14 Dec<br>2026
+| [https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO-Free#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.0+ / Python 3.9+<br>Supports 67 public trackers with deduplication.
 |-
 | [https://academictorrents.com/ 🌐 Academic Torrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -604,6 +604,13 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [PluginDownloadURL 📥&nbsp;Download<br>[ReadmeURL 📖&nbsp;Readme]
 |
 -->
+|-
+| [https://dht.pp.ua/ [[https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.png]] !AiO!]
+| [https://github.com/OAI-Author/AiO OAI-Author]
+| 1.1.0
+| 12 Dec<br>2026
+| [https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.0+ / Python 3.9+<br>All-in-one search across 70+ trackers and DHT. No duplicates!
 |-
 | [https://bakabt.me [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/bakabt.png]] BakaBT]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
