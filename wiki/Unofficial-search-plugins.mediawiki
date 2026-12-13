@@ -33,7 +33,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |
 -->
 |-
-| [[https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.png]] [https://github.com/OAI-Author/AiO-Free !AiO! Free]
+| [https://github.com/OAI-Author/AiO-Free [[https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.png]]  !AiO!-Free]
 | [https://github.com/OAI-Author/AiO-Free OAI-Author]
 | 1.0.0
 | 14 Dec<br>2026
