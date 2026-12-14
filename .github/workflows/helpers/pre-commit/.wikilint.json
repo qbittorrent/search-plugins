@@ -1,6 +1,5 @@
 {
     "rules": {
-        "lonely-bracket": 0,
-        "tag-like": [2, { "img": 0 }]
+        "lonely-bracket": 0
     }
 }

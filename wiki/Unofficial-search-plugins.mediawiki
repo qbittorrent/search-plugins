@@ -9,7 +9,7 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 * '''Please keep the list sorted by <code>Search Engine</code> name.'''
 * '''If a plugin listed here has issues, report them directly to the author.'''<br>If the author is unresponsive, feel free to fix the plugin yourself and update its link on this wiki page.
 * The plugins shown as ❌ or ❗ will result in the slowdown and malfunction of other plugins as well, hence the use of these plugins is strongly discouraged.
-* Host favicons directly in your repository.<br>Do not fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.<br>Due to limited GitHub support, the only supported formats are <code>.png</code> and <code>.jpg</code>. <code>.ico</code> is not supported.
+* Host favicons directly in your repository.<br>Do not fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.<br>Due to limited GitHub support, <code>.ico</code> is not supported. The only supported formats are <code>.png</code> and <code>.jpg</code>.
 
 ⚠️ We removed support for Python 2. Please upgrade to Python 3 to continue using the search function.
 The minimum supported Python version (across all platforms) is specified at [https://github.com/qbittorrent/qBittorrent/blob/master/INSTALL#L21-L23 here].
@@ -18,12 +18,12 @@ The minimum supported Python version (across all platforms) is specified at [htt
 
 {|class="sortable"
 |-
-!  Search Engine
-!  Author (Repository)
-!  Version
-!  Last Update
-!  Download Link
-!  Comments
+! Search Engine
+! Author (Repository)
+! Version
+! Last Update
+! Download Link
+! Comments
 <!-- Entry template, every entry must follow this format
 |-
 | [SiteURL [[SiteFaviconURL]] SiteName]
@@ -34,7 +34,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 |
 -->
 |-
-| [https://github.com/OAI-Author/AiO-Free [[https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.png]]  !AiO!-Free]
+| [https://github.com/OAI-Author/AiO-Free [[https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.png]] !AiO!-Free]
 | [https://github.com/OAI-Author/AiO-Free OAI-Author]
 | 1.0.0
 | 14 Dec<br>2026
@@ -590,12 +590,12 @@ The minimum supported Python version (across all platforms) is specified at [htt
 
 {|class="sortable"
 |-
-!  Search Engine
-!  Author (Repository)
-!  Version
-!  Last Update
-!  Download Link
-!  Comments
+! Search Engine
+! Author (Repository)
+! Version
+! Last Update
+! Download Link
+! Comments
 <!-- Entry template, every entry must follow this format
 |-
 | [SiteURL [[SiteFaviconURL]] SiteName]
@@ -781,7 +781,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://gitlab.com/CrimsonKoba/qb-search-plugin/-/raw/master/unionfansub.py 📥&nbsp;Download]<br> [https://gitlab.com/CrimsonKoba/qb-search-plugin 📖&nbsp;Readme]
 | ✔️ qbt 4.5.x / Python 3.+
 |-
-| [https://yggapi.eu <img src="https://raw.githubusercontent.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/main/ygg-16x16.ico"> YggAPI]
+| [https://yggapi.eu 🌐 YggAPI]
 | [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin Laiteux]
 | 1.1
 | 31 Jan<br>2025
