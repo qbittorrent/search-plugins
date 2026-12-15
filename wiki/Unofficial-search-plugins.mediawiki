@@ -781,6 +781,13 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://gitlab.com/CrimsonKoba/qb-search-plugin/-/raw/master/unionfansub.py 📥&nbsp;Download]<br> [https://gitlab.com/CrimsonKoba/qb-search-plugin 📖&nbsp;Readme]
 | ✔️ qbt 4.5.x / Python 3.+
 |-
+| [https://www.yemapt.org/ 🌐 YemaPT]
+| [https://github.com/mustangpt/yemapt-qbittorrent-search-plugin mustangpt]
+| 1.0
+| 15 Dec<br>2026
+| [https://raw.githubusercontent.com/mustangpt/yemapt-qbittorrent-search-plugin/yemapt/yemapt.py 📥&nbsp;Download]<br>[https://github.com/mustangpt/yemapt-qbittorrent-search-plugin#readme 📖&nbsp;Readme]
+| Python 3.9+<br>Requires a YemaPT API Auth Key. [https://github.com/mustangpt/yemapt-qbittorrent-search-plugin/blob/yemapt/README.zh-CN.md 中文安装说明]
+|-
 | [https://yggapi.eu 🌐 YggAPI]
 | [https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin Laiteux]
 | 1.1
