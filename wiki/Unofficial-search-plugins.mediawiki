@@ -1,5 +1,3 @@
-= Unofficial Search Plugins =
-
 Here you can find unofficial search engine plugins for qBittorrent that are made available by the community.
 
 == Read First ==
