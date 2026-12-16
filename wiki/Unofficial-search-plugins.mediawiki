@@ -1,18 +1,23 @@
-Here you can find unofficial search engine plugins for qBittorrent that are made available by the community
+= Unofficial Search Plugins =
+
+Here you can find unofficial search engine plugins for qBittorrent that are made available by the community.
 
 == Read First ==
-* '''Search plugins are Python scripts (third-party code). They are not guaranteed to be safe. Install only from sources you trust, and review the script before installing.'''
-* To install search engine plugins, follow [[Install-search-plugins#steps-to-install-search-plugins-qbittorrent-version-3110-or-more-recent|this tutorial]].
-* To request search plugins not listed in this page, update [[Request-unofficial-search-plugin|this page]].
-* To write your own search plugins, please follow [[How-to-write-a-search-plugin|this tutorial]].
-* If you wrote one, you're welcome to add it to these tables.
-* '''Please keep the list sorted by <code>Search Engine</code> name.'''
-* '''If a plugin listed here has issues, report them directly to the author.'''<br>If the author is unresponsive, feel free to fix the plugin yourself and update its link on this wiki page.
-* The plugins shown as ❌ or ❗ will result in the slowdown and malfunction of other plugins as well, hence the use of these plugins is strongly discouraged.
-* Host favicons directly in your repository.<br>Do not fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.<br>Due to limited GitHub support, <code>.ico</code> is not supported. The only supported formats are <code>.png</code> and <code>.jpg</code>.
 
-⚠️ We removed support for Python 2. Please upgrade to Python 3 to continue using the search function.
-The minimum supported Python version (across all platforms) is specified at [https://github.com/qbittorrent/qBittorrent/blob/master/INSTALL#L21-L23 here].
+=== For Users ===
+* '''⚠️ Search plugins are Python scripts (third-party code). They are not guaranteed to be safe. Install only from sources you trust, and review the script before installing.'''
+* To install search engine plugins, follow [[Install-search-plugins#steps-to-install-search-plugins-qbittorrent-version-3110-or-more-recent|this tutorial]].
+* To request search plugins not listed on this page, update [[Request-unofficial-search-plugin|this page]].
+* To write your own search plugins, please follow [[How-to-write-a-search-plugin|this tutorial]].
+* '''If a plugin listed here has issues, report them directly to the author.'''<br>You can reach them via the link in the <code>Author (Repository)</code> column.<br>If they are unresponsive, feel free to fix the plugin yourself and update its link on this wiki page.
+* Plugins marked as ❌ or ❗ can slow down or break other plugins, so using them is strongly discouraged.
+
+=== For Plugin Authors ===
+* If you wrote a plugin, you're welcome to add it to these tables.
+* '''Please keep the list sorted lexicographically by <code>Search Engine</code> name.'''
+* Host favicons directly in your repository.<br>Do not fetch them via [https://www.google.com/s2/favicons Google's service] or any external sites, as this sends requests to their servers.<br>Due to GitHub limitations, <code>.ico</code> is not supported. The only supported formats are <code>.png</code> (recommended) and <code>.jpg</code>.
+* For the <code>Comments</code> field, include only ''concise'' information about the plugin itself, such as compatibility, limitations, or special behavior.<br>Do not describe or promote the site or its content. Keep this page safe for work.
+* We removed support for Python 2. Please upgrade to Python 3 to continue using the search function.<br>The minimum supported Python version is specified [https://github.com/qbittorrent/qBittorrent/blob/master/INSTALL#L21-L23 here].
 
 == Plugins for Public Sites ==
 
@@ -39,14 +44,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0.0
 | 14 Dec<br>2026
 | [https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO-Free#readme 📖&nbsp;Readme]
-| ✔️ qbt 5.0+ / Python 3.9+<br>Supports 67 public trackers with deduplication.
+| ✔️ qbt 5.0+ / Python 3.9+
 |-
 | [https://97d.org/ 🌐 97D]
 | [https://github.com/97Dhub/qbittorrent-97d-plugin 97Dhub]
 | 1.0
 | 15 Dec<br>2026
 | [https://raw.githubusercontent.com/97Dhub/qbittorrent-97d-plugin/main/site_97d.py 📥&nbsp;Download]<br>[https://github.com/97Dhub/qbittorrent-97d-plugin#readme 📖&nbsp;Readme]
-| ✔️ qbt 4.x / 5.x / Python 3.x<br>Public adult BT index (JAV, Chinese/Domestic, Anime, Doujinshi, Games, AI).
+| ✔️ qbt 4.x / 5.x / Python 3.x
 |-
 | [https://academictorrents.com/ 🌐 Academic Torrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -236,7 +241,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0
 | 10 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/goggames.py 📥&nbsp;Download]
-| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read this [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH) INFO]
+| ✔️ qbt 4.5.x / Python 3.9.x<br>❗ Pls read this [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Plugin-gog%E2%80%90games-(ESPA%C3%91OL-%7C-ENGLISH) INFO]
 |-
 | [https://archive.org/ [[https://raw.githubusercontent.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin/main/internetarchive.png]] Internet Archive]
 | [https://github.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin OyunErbabi]
@@ -250,14 +255,14 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 2.12
 | 27 Oct<br>2026
 | [https://raw.githubusercontent.com/arihan-1560795/jackettdedup/main/jackettdedup.py 📥&nbsp;Download]<br>[https://github.com/arihan-1560795/jackettdedup#readme 📖&nbsp;Readme]
-| ✔️ qbt 5.1.x / Python 3.9+ <br>Needs [https://github.com/Jackett/Jackett Jackett]. Replaces the official Jackett plugin. Merges torrent search results + trackers that share the same infohash into one row. Also dedupes torrents with matching names+sizes
+| ✔️ qbt 5.1.x / Python 3.9+ <br>Needs [https://github.com/Jackett/Jackett Jackett]. Replaces the official Jackett plugin.
 |-
 | [https://github.com/gusperroni/jackettless [[https://raw.githubusercontent.com/gusperroni/jackettless/main/icon.png]] Jackettless]
 | [https://github.com/gusperroni/jackettless gusperroni]
 | 1.10
 | 21 Nov<br>2026
 | [https://raw.githubusercontent.com/gusperroni/jackettless/main/jackettless.py 📥&nbsp;Download]<br>[https://github.com/gusperroni/jackettless#readme 📖&nbsp;Readme]
-| ✔️ qbt 5.3.x / Python 3.9+ <br>Runs [https://github.com/Jackett/Jackett Jackett]'s indexer definitions directly, without a Jackett server. Searches every public indexer by default. Settings, as private trackers and logins, are set in <code>jackettless.json</code>. Merge duplicate results by infohash, as done by [https://github.com/arihan-1560795/jackettdedup jackettdedup]
+| ✔️ qbt 5.3.x / Python 3.9+ <br>Runs [https://github.com/Jackett/Jackett Jackett]'s indexer definitions directly, without a Jackett server.
 |-
 | [https://katcr.to/ [[https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.png]] Kickass Torrent]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -334,7 +339,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0
 | 06 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/nekobt.py 📥&nbsp;Download]
-| ✔️ qbt 4.5.x+ / Python 3.9.x+
+| ✔️ qbt 4.5.x / Python 3.9.x
 |-
 | [https://nyaa.pantsu.cat/ [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaapantsu.png]] Nyaa.pantsu]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
@@ -404,7 +409,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.1
 | 27 Dec<br>2025
 | [https://raw.githubusercontent.com/Ashalda/sktorrent-qbt/refs/heads/main/sktorrent.py 📥&nbsp;Download]
-| ✔️ qbt 5.1.x / Python 3.9.x <br>WORKING WITHOUT LOGIN - EVERYTHING EXCEPT XXX AND SOFTWARE
+| ✔️ qbt 5.1.x / Python 3.9.x
 |-
 | [https://small-games.info/ [[https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.png]] small-games]
 | [https://github.com/hannsen/qbittorrent_search_plugins/ hannsen]
@@ -509,7 +514,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0
 | 16 Aug<br>2026
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentclaw.py 📥&nbsp;Download]
-| ✔️ qbt 4.x / Python 3.10+ <br>Torznab aggregator (~10 sources). Free API key optional via TORRENTCLAW_API_KEY env var.
+| ✔️ qbt 4.x / Python 3.10+ <br>Torznab aggregator. Free API key optional via TORRENTCLAW_API_KEY env var.
 |-
 | [https://torrentdownload.info/ [[https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentdownload.png]] TorrentDownload]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -618,7 +623,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.1.0
 | 12 Dec<br>2026
 | [https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO#readme 📖&nbsp;Readme]
-| ✔️ qbt 5.0+ / Python 3.9+<br>All-in-one search across 70+ trackers and DHT. No duplicates!
+| ✔️ qbt 5.0+ / Python 3.9+
 |-
 | [https://bakabt.me [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/bakabt.png]] BakaBT]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
@@ -681,7 +686,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0
 | 06 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/latteam.py 📥&nbsp;Download]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Lat%E2%80%90team 📖&nbsp;Readme]
-| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| ✔️ qbt 4.5.x / Python 3.9.x<br>❗ Pls read the guide
 |-
 | [https://www.lostfilm.tv/ [[https://raw.githubusercontent.com/bugsbringer/qbit-plugins/master/lostfilm.png]] LostFilm.TV]
 | [https://github.com/bugsbringer/qbit-plugins Bugsbringer]
@@ -695,7 +700,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 1.0
 | 10 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/milkie.py 📥&nbsp;Download]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Guia-plugin-Milkie 📖&nbsp;Readme]
-| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| ✔️ qbt 4.5.x / Python 3.9.x<br>❗ Pls read the guide
 |-
 | [https://ncore.pro/ [[https://raw.githubusercontent.com/darktohka/qbittorrent-plugins/master/resources/ncore.png]] nCore]
 | [https://github.com/darktohka/qbittorrent-plugins darktohka]
@@ -779,7 +784,7 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | 2.0
 | 05 Mar<br>2026
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/unionfansub.py 📥&nbsp;Download]<br> [https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda/wiki/Gu%C3%ADa-para-plugin-Uni%C3%B3n-fansub 📖&nbsp;Readme]
-| ✔️ qbt 4.5.x+ / Python 3.9.x+<br>❗ Pls read the guide
+| ✔️ qbt 4.5.x / Python 3.9.x<br>❗ Pls read the guide
 |-
 | [https://torrent.unionfansub.com/ 🌐 UnionFansub]
 | [https://gitlab.com/CrimsonKoba/qb-search-plugin CrimsonKoba]
