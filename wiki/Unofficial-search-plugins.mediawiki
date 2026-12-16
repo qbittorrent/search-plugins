@@ -41,6 +41,13 @@ The minimum supported Python version (across all platforms) is specified at [htt
 | [https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.py 📥&nbsp;Download]<br>[https://github.com/OAI-Author/AiO-Free#readme 📖&nbsp;Readme]
 | ✔️ qbt 5.0+ / Python 3.9+<br>Supports 67 public trackers with deduplication.
 |-
+| [https://97d.org/ 🌐 97D]
+| [https://github.com/97Dhub/qbittorrent-97d-plugin 97Dhub]
+| 1.0
+| 15 Dec<br>2026
+| [https://raw.githubusercontent.com/97Dhub/qbittorrent-97d-plugin/main/site_97d.py 📥&nbsp;Download]<br>[https://github.com/97Dhub/qbittorrent-97d-plugin#readme 📖&nbsp;Readme]
+| ✔️ qbt 4.x / 5.x / Python 3.x<br>Public adult BT index (JAV, Chinese/Domestic, Anime, Doujinshi, Games, AI).
+|-
 | [https://academictorrents.com/ 🌐 Academic Torrents]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.2
