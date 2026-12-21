@@ -37,8 +37,8 @@ Please keep the list sorted alphabetically by the `Site` column.
 | Descargas2020.org | NO | N/A | ~Inglés / Latino / Castellano~ This is no longer working |
 | dirtytorrents.com | NO | N/A | ~Torrent search engine from different trackers~ This has been discontinued |
 | dontorrent.org | NO | N/A | ~Inglés / Castellano~ moved to tomadivx.net |
-| ext.to | NO | N/A | Torrent Search Engine and tracker, aggregates multiple popular sites |
 | ex-torrenty.org | NO | N/A | |
+| ext.to | NO | N/A | Torrent Search Engine and tracker, aggregates multiple popular sites |
 | extremlymtorrents.ws | NO | N/A | |
 | gay-torrents.net | NO | N/A | LGBT Content, requires login |
 | GranTorrent.eu | NO | N/A | ~Inglés / Latino / Castellano~ This is no longer working |
