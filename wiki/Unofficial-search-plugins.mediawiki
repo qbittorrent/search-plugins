@@ -72,6 +72,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/ali213.py 📥&nbsp;Download]<br> [https://github.com/hannsen/qbittorrent_search_plugins#user-content-ali213net--ali213py 📖&nbsp;Readme]
 | ✔️ qbt 4.1.x / Python 3.5.0 <br>❗ qbt 4.3.0.1 / Python 3.9
 |-
+| [https://anibt.net 🌐 Anibt]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/anibt.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; Python 3.9+ / qBittorrent 5.x
+|-
 | [https://anidex.info/ 🌐 anidex.info]
 | [https://github.com/nindogo Ni Ndogo]
 | 0.02
@@ -106,6 +113,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | 22 Feb<br>2025
 | [https://raw.githubusercontent.com/nklido/qBittorrent_search_engines/master/engines/audiobookbay.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.12.x
+|-
+| [https://bigfangroup.org 🌐 BigFANGroup]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/bigfangroup.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; mirror failover (.torrent)
 |-
 | [https://bitsearch.to/ 🌐 Bit Search]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
@@ -269,6 +283,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
 |-
+| [https://knaben.org 🌐 Knaben]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.1
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/knaben.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON API aggregator
+|-
 | [https://linuxtracker.org/ 🌐 Linux Tracker]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.00
@@ -296,6 +317,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | 16 Apr<br>2021
 | [https://raw.githubusercontent.com/joseeloren/search-plugins/master/nova3/engines/maxitorrent.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.5.0
+|-
+| [https://megapeer.vip 🌐 MegaPeer]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/megapeer.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; mirror failover (.torrent)
 |-
 | [https://www21.mejortorrent.zip/ [[https://raw.githubusercontent.com/iordic/qbittorrent-search-plugins/master/images/icons/mejortorrent.png]] MejorTorrent]
 | [https://github.com/iordic/qbittorrent-search-plugins iordic]
@@ -339,6 +367,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/nekobt.py 📥&nbsp;Download]
 | ✔️ qbt 4.5.x / Python 3.9.x
 |-
+| [https://nnmclub.to 🌐 NoNaMe Club]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/nonameclub.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; POST tracker search (.torrent)
+|-
 | [https://nyaa.pantsu.cat/ [[https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/master/engines/nyaapantsu.png]] Nyaa.pantsu]
 | [https://github.com/MadeOfMagicAndWires/qBit-plugins Made Of Magic<br>And Wires]
 | 1.3
@@ -374,12 +409,26 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/pediatorrent.py 📥&nbsp;Download]
 | ✔️ qbt 5.0.x / Python 3.9.x
 |-
+| [https://addon.peerflix.mov 🌐 Peerflix]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/peerflix.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON endpoint
+|-
 | [https://pirateiro.com/ [[https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/pirateiro.png]] Pirateiro]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
 | 1.0
 | 28 Jul<br>2022
 | [https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/pirateiro.py 📥&nbsp;Download]
 | ✔️ qbt 4.3.x / Python 3.8.5
+|-
+| [https://rarbgdump.com 🌐 RARBG Dump]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.00
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/rarbgdump.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON archive API
 |-
 | [https://redetorrent.com/ 🌐 Rede Torrent]
 | [https://github.com/bebetoh bebetoh]
@@ -401,6 +450,20 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | 20 Nov<br>2025
 | [https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutor.py 📥&nbsp;Download]<br> [https://github.com/imDMG/qBt_SE/blob/master/README.md#rutrackerorg 📖&nbsp;Readme]
 | ✔️ qbt 4.2.x / Python 3.7+
+|-
+| [https://seadex.moe 🌐 SeaDex]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.00
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/seadex.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON endpoint
+|-
+| [https://showrss.info 🌐 showRSS]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/showrss.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; XML RSS feed parser
 |-
 | [https://sktorrent.eu 🌐 SkTorrent]
 | [https://github.com/Ashalda/sktorrent-qbt Ashalda]
@@ -437,6 +500,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/solidtorrents.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
 |-
+| [https://stremthru.13377001.xyz 🌐 StremThru Torz]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/stremthru.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON endpoint
+|-
 | [https://subsplease.org/ 🌐 SubsPlease]
 | [https://github.com/kli885/qBittorent-SubsPlease-Search-Plugin PlutoMonkey (kli885)]
 | 1.0
@@ -457,6 +527,13 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | 19 May<br>2017
 | [https://raw.githubusercontent.com/phuongtailtranminh/qBittorrent-Nyaa-Search-Plugin/master/nyaa.py 📥&nbsp;Download]
 | ✔️ qbt 4.0.x / Python 3.5.0
+|-
+| [https://theblackholebay.lol 🌐 The Black Hole Bay]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/theblackholebay.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON/HTML search
 |-
 | [https://thepiratebay.org/ [[https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/thepiratebay.png]] ThePirateBay]
 | [https://github.com/LightDestory/qBittorrent-Search-Plugins LightDestory]
@@ -542,12 +619,40 @@ Here you can find unofficial search engine plugins for qBittorrent that are made
 | [https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/torrentgalaxy.py 📥&nbsp;Download]
 | ✔️ qbt 4.1.6+ / Python 3.11.4
 |-
+| [https://torrentio.strem.fun 🌐 Torrentio]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/torrentio.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON endpoint
+|-
+| [https://www.torrentkitty.tv 🌐 TorrentKitty]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 2.2
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/torrentkitty.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; HTMLParser
+|-
+| [https://torrentsdb.com 🌐 TorrentsDB]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/torrentsdb.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON endpoint
+|-
 | [https://traht.org/ 🌐 TrahT]
 | [https://github.com/BurningMop/qBittorrent-Search-Plugins BurningMop]
 | 1.0
 | 27 Dec<br>2023
 | [https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/traht.py 📥&nbsp;Download]
 | ✔️ qbt 4.6.x / Python 3.9.x
+|-
+| [https://trovesearch.org 🌐 Trove Search]
+| [https://github.com/0ozrx/qbittorrent-search-plugins-pack 0ozrx]
+| 1.0
+| 22 Dec<br>2026
+| [https://raw.githubusercontent.com/0ozrx/qbittorrent-search-plugins-pack/main/engines/trovesearch.py 📥&nbsp;Download]<br>[https://github.com/0ozrx/qbittorrent-search-plugins-pack#readme 📖&nbsp;Readme]
+| ✔️ qbt 5.1.x / Python 3.9+<br>Pure stdlib; JSON/HTML search
 |-
 | [https://tsukihime.org/ [[https://raw.githubusercontent.com/dominc8/qbittorrent-tsukihime-search-plugin/master/tsukihime_icon.png]] TsukiHime]
 | [https://github.com/dominc8/qbittorrent-tsukihime-search-plugin dominc8]
